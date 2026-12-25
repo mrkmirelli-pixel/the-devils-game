@@ -1,0 +1,1202 @@
+{
+"Arrow Island": {
+"ja": "アロー島",
+"ko": "화살 섬",
+"es": "Isla de las Flechas",
+"fr": "L'Île aux Flèches",
+"de": "Pfeilinsel",
+"ru": "Остров стрел",
+"ka": "ისრების კუნძული",
+"zh_CN": "箭之岛"
+},
+"Arrow Island.": {
+"ja": "アロー島。",
+"ko": "화살 섬.",
+"es": "Isla de las Flechas.",
+"fr": "L'Île aux Flèches.",
+"de": "Pfeilinsel.",
+"ru": "Остров стрел.",
+"ka": "ისრების კუნძული.",
+"zh_CN": "箭之岛。"
+},
+"Auction for arrows, then search the island. The first to open the treasure ends the game.": {
+"ja": "矢を競り、島を探索する。最初に宝箱を開けた者がゲームを終わらせる。",
+"ko": "화살을 경매로 얻고 섬을 수색한다. 보물상자를 가장 먼저 연 사람이 게임을 끝낸다.",
+"es": "Subasta de flechas y búsqueda por la isla. Quien abra primero el tesoro termina la partida.",
+"fr": "Enchères pour des flèches, puis fouille de l'île. Le premier à ouvrir le trésor met fin à la partie.",
+"de": "Pfeile ersteigern, dann die Insel durchsuchen. Wer zuerst die Schatzkiste öffnet, beendet das Spiel.",
+"ru": "Торги за стрелы, затем поиски по острову. Кто первым откроет сокровище, тот завершает игру.",
+"ka": "ისრებზე აუქციონი, შემდეგ კუნძულის ძებნა. ვინც პირველი გახსნის განძს, თამაშს ამთავრებს.",
+"zh_CN": "竞拍箭矢，然后搜索全岛。最先打开宝箱的人结束游戏。"
+},
+"Bid Bingo": {
+"ja": "ビッドビンゴ",
+"ko": "입찰 빙고",
+"es": "Bingo de Pujas",
+"fr": "Bingo d'Enchères",
+"de": "Gebots-Bingo",
+"ru": "Бинго ставок",
+"ka": "ბიდ ბინგო",
+"zh_CN": "竞价宾果"
+},
+"Bid Bingo.": {
+"ja": "ビッドビンゴ。",
+"ko": "입찰 빙고.",
+"es": "Bingo de Pujas.",
+"fr": "Bingo d'Enchères.",
+"de": "Gebots-Bingo.",
+"ru": "Бинго ставок.",
+"ka": "ბიდ ბინგო.",
+"zh_CN": "竞价宾果。"
+},
+"Name a shape in the open, bid for it in secret, and learn only at the end what you won for your card.": {
+"ja": "形を公開で宣言し、非公開で入札する。カードに何を得たかは最後まで分からない。",
+"ko": "도형을 공개로 부르고 비공개로 입찰한다. 카드에 무엇을 얻었는지는 마지막에야 안다.",
+"es": "Nombra una forma en abierto, puja por ella en secreto y descubre solo al final qué ganaste para tu cartón.",
+"fr": "Annoncez une forme en public, enchérissez en secret et ne découvrez qu'à la fin ce que vous avez gagné pour votre carte.",
+"de": "Nenne offen eine Form, biete heimlich darauf und erfahre erst am Ende, was du für deine Karte gewonnen hast.",
+"ru": "Назовите фигуру открыто, делайте ставку тайно и узнайте только в конце, что вы выиграли для своей карточки.",
+"ka": "ფორმა დაასახელე ღიად, ფსონი დადე ფარულად და მხოლოდ ბოლოს გაიგე, რა მოიგე შენი ბარათისთვის.",
+"zh_CN": "公开说出一个形状，秘密出价，直到最后才知道你为卡片赢得了什么。"
+},
+"Big or Small": {
+"ja": "ビッグ・オア・スモール",
+"ko": "빅 오어 스몰",
+"es": "Grande o Pequeña",
+"fr": "Grand ou Petit",
+"de": "Groß oder Klein",
+"ru": "Больше или меньше",
+"ka": "დიდი თუ პატარა",
+"zh_CN": "大还是小"
+},
+"Big or Small.": {
+"ja": "ビッグ・オア・スモール。",
+"ko": "빅 오어 스몰.",
+"es": "Grande o Pequeña.",
+"fr": "Grand ou Petit.",
+"de": "Groß oder Klein.",
+"ru": "Больше или меньше.",
+"ka": "დიდი თუ პატარა.",
+"zh_CN": "大还是小。"
+},
+"One of you duels the dealer's card. The other bets whether that card will be bigger or smaller.": {
+"ja": "一人がディーラーのカードと勝負し、もう一人はそのカードが大きいか小さいかに賭ける。",
+"ko": "한 명은 딜러의 카드와 대결하고, 다른 한 명은 그 카드가 더 클지 작을지에 건다.",
+"es": "Uno de vosotros se enfrenta a la carta del crupier. El otro apuesta si esa carta será mayor o menor.",
+"fr": "L'un de vous affronte la carte du croupier. L'autre parie que cette carte sera plus grande ou plus petite.",
+"de": "Einer von euch tritt gegen die Karte des Dealers an. Der andere wettet, ob diese Karte größer oder kleiner ist.",
+"ru": "Один из вас играет против карты дилера. Другой ставит на то, будет ли эта карта больше или меньше.",
+"ka": "ერთ-ერთი თქვენგანი დილერის კარტს ეჯიბრება. მეორე ფსონს დებს, ის კარტი უფრო დიდი იქნება თუ პატარა.",
+"zh_CN": "你们中一人与庄家的牌对决，另一人押这张牌会更大还是更小。"
+},
+"Held Breath": {
+"ja": "息止め",
+"ko": "숨 참기",
+"es": "Aguantar la Respiración",
+"fr": "Retenir son Souffle",
+"de": "Luft anhalten",
+"ru": "Задержка дыхания",
+"ka": "სუნთქვის შეკავება",
+"zh_CN": "屏住呼吸"
+},
+"Held Breath.": {
+"ja": "息止め。",
+"ko": "숨 참기.",
+"es": "Aguantar la Respiración.",
+"fr": "Retenir son Souffle.",
+"de": "Luft anhalten.",
+"ru": "Задержка дыхания.",
+"ka": "სუნთქვის შეკავება.",
+"zh_CN": "屏住呼吸。"
+},
+"Six hundred seconds each. Hold the longest and take the round. Everyone pays what they held.": {
+"ja": "各自600秒。最も長く止めた者がラウンドを取る。全員が止めた時間を支払う。",
+"ko": "각자 600초. 가장 오래 참은 사람이 라운드를 가져간다. 모두 참은 시간만큼 낸다.",
+"es": "Seiscientos segundos cada uno. Quien aguante más gana la ronda. Todos pagan lo que aguantaron.",
+"fr": "Six cents secondes chacun. Qui tient le plus longtemps remporte la manche. Chacun paie ce qu'il a tenu.",
+"de": "Je sechshundert Sekunden. Wer am längsten anhält, gewinnt die Runde. Alle zahlen, was sie gehalten haben.",
+"ru": "По шестьсот секунд каждому. Кто продержится дольше, берёт раунд. Каждый платит столько, сколько продержался.",
+"ka": "თითოეულს ექვსასი წამი. ვინც ყველაზე დიდხანს გაუძლებს, რაუნდს იგებს. ყველა იხდის იმდენს, რამდენსაც გაუძლო.",
+"zh_CN": "每人六百秒。屏息最久的人赢下本轮。所有人按自己屏息的时间付出代价。"
+},
+"Colour Count": {
+"ja": "カラーカウント",
+"ko": "컬러 카운트",
+"es": "Cuenta de Colores",
+"fr": "Compte des Couleurs",
+"de": "Farbenzählen",
+"ru": "Счёт цветов",
+"ka": "ფერების დათვლა",
+"zh_CN": "颜色计数"
+},
+"Colour Count.": {
+"ja": "カラーカウント。",
+"ko": "컬러 카운트.",
+"es": "Cuenta de Colores.",
+"fr": "Compte des Couleurs.",
+"de": "Farbenzählen.",
+"ru": "Счёт цветов.",
+"ka": "ფერების დათვლა.",
+"zh_CN": "颜色计数。"
+},
+"Wild cards count for everyone. Claim a colour, or doubt and bet against it.": {
+"ja": "ワイルドカードは全員に数えられる。色を宣言するか、疑って逆に賭ける。",
+"ko": "와일드 카드는 모두에게 센다. 색을 선언하거나, 의심하고 반대로 건다.",
+"es": "Los comodines cuentan para todos. Reclama un color, o duda y apuesta en contra.",
+"fr": "Les jokers comptent pour tout le monde. Revendiquez une couleur, ou doutez et pariez contre.",
+"de": "Joker zählen für alle. Beanspruche eine Farbe oder zweifle und wette dagegen.",
+"ru": "Джокеры считаются для всех. Заявите цвет или усомнитесь и поставьте против.",
+"ka": "ვაილდ კარტები ყველასთვის ითვლება. მოითხოვე ფერი ან ეჭვი შეიტანე და საწინააღმდეგოზე დადე ფსონი.",
+"zh_CN": "百搭牌对所有人都算。宣称一种颜色，或者怀疑并押反面。"
+},
+"Three Dice Call": {
+"ja": "スリーダイス・コール",
+"ko": "세 주사위 콜",
+"es": "Llamada de Tres Dados",
+"fr": "Appel aux Trois Dés",
+"de": "Drei-Würfel-Ansage",
+"ru": "Зов трёх костей",
+"ka": "სამი კამათლის გამოძახება",
+"zh_CN": "三骰叫点"
+},
+"Three Dice Call.": {
+"ja": "スリーダイス・コール。",
+"ko": "세 주사위 콜.",
+"es": "Llamada de Tres Dados.",
+"fr": "Appel aux Trois Dés.",
+"de": "Drei-Würfel-Ansage.",
+"ru": "Зов трёх костей.",
+"ka": "სამი კამათლის გამოძახება.",
+"zh_CN": "三骰叫点。"
+},
+"Build three-dice hands and predict your round total.": {
+"ja": "ダイス3つで役を作り、ラウンドの合計を予想する。",
+"ko": "주사위 세 개로 패를 만들고 라운드 합계를 예측한다.",
+"es": "Forma manos de tres dados y predice el total de tu ronda.",
+"fr": "Composez des mains de trois dés et prédisez votre total de manche.",
+"de": "Bilde Hände aus drei Würfeln und sage deine Rundensumme voraus.",
+"ru": "Собирайте комбинации из трёх костей и предсказывайте сумму за раунд.",
+"ka": "ააწყვე სამკამათლიანი ხელები და იწინასწარმეტყველე რაუნდის ჯამი.",
+"zh_CN": "用三个骰子组成牌型，并预测自己本轮的总数。"
+},
+"Either Or": {
+"ja": "エイザー・オア",
+"ko": "양자택일",
+"es": "Esto o Aquello",
+"fr": "L'un ou l'Autre",
+"de": "Entweder Oder",
+"ru": "Одно из двух",
+"ka": "ერთი ან მეორე",
+"zh_CN": "二选一"
+},
+"Either Or.": {
+"ja": "エイザー・オア。",
+"ko": "양자택일.",
+"es": "Esto o Aquello.",
+"fr": "L'un ou l'Autre.",
+"de": "Entweder Oder.",
+"ru": "Одно из двух.",
+"ka": "ერთი ან მეორე.",
+"zh_CN": "二选一。"
+},
+"Ten choices and four mini-games, each revealed only when its turn comes.": {
+"ja": "十の選択と四つのミニゲーム。それぞれ順番が来て初めて明かされる。",
+"ko": "열 번의 선택과 네 개의 미니게임. 각각 차례가 와야 공개된다.",
+"es": "Diez elecciones y cuatro minijuegos, cada uno revelado solo cuando le llega su turno.",
+"fr": "Dix choix et quatre mini-jeux, chacun révélé seulement quand vient son tour.",
+"de": "Zehn Entscheidungen und vier Minispiele, jedes erst enthüllt, wenn es an der Reihe ist.",
+"ru": "Десять выборов и четыре мини-игры, каждая раскрывается только в свой черёд.",
+"ka": "ათი არჩევანი და ოთხი მინი-თამაში, თითოეული მხოლოდ თავის რიგზე ჩანს.",
+"zh_CN": "十次选择和四个小游戏，每个都在轮到时才揭晓。"
+},
+"Fence Line": {
+"ja": "フェンスライン",
+"ko": "펜스 라인",
+"es": "Línea de Vallas",
+"fr": "Ligne de Clôtures",
+"de": "Zaunlinie",
+"ru": "Линия заборов",
+"ka": "ღობის ხაზი",
+"zh_CN": "围栏线"
+},
+"Fence Line.": {
+"ja": "フェンスライン。",
+"ko": "펜스 라인.",
+"es": "Línea de Vallas.",
+"fr": "Ligne de Clôtures.",
+"de": "Zaunlinie.",
+"ru": "Линия заборов.",
+"ka": "ღობის ხაზი.",
+"zh_CN": "围栏线。"
+},
+"Move, then build. When the walls close, the squares you hold are your score.": {
+"ja": "動いて、壁を建てる。壁が閉じたとき、自分の領域のマスが得点になる。",
+"ko": "이동한 뒤 벽을 세운다. 벽이 닫히면 내가 차지한 칸이 점수가 된다.",
+"es": "Muévete y luego construye. Cuando se cierran los muros, las casillas que posees son tu puntuación.",
+"fr": "Déplacez-vous, puis construisez. Quand les murs se ferment, les cases que vous tenez font votre score.",
+"de": "Bewege dich, dann baue. Wenn sich die Mauern schließen, zählen die Felder, die du hältst.",
+"ru": "Сходите, затем стройте. Когда стены замкнутся, ваши клетки станут очками.",
+"ka": "გადაადგილდი, შემდეგ ააშენე. როცა კედლები დაიხურება, შენი უჯრები შენი ქულაა.",
+"zh_CN": "先移动，再建造。围墙合拢时，你占有的格子就是你的分数。"
+},
+"The Garden Grid": {
+"ja": "ガーデングリッド",
+"ko": "가든 그리드",
+"es": "La Cuadrícula del Jardín",
+"fr": "La Grille du Jardin",
+"de": "Das Gartenraster",
+"ru": "Сад-сетка",
+"ka": "ბაღის ბადე",
+"zh_CN": "花园方格"
+},
+"The Garden Grid.": {
+"ja": "ガーデングリッド。",
+"ko": "가든 그리드.",
+"es": "La Cuadrícula del Jardín.",
+"fr": "La Grille du Jardin.",
+"de": "Das Gartenraster.",
+"ru": "Сад-сетка.",
+"ka": "ბაღის ბადე.",
+"zh_CN": "花园方格。"
+},
+"Bid on the quieter group and line up your three animals.": {
+"ja": "静かな方のグループに入札し、三匹の動物を一列に並べる。",
+"ko": "조용한 쪽 무리에 입찰하고 동물 세 마리를 한 줄로 맞춘다.",
+"es": "Puja por el grupo más tranquilo y alinea tus tres animales.",
+"fr": "Enchérissez sur le groupe le plus calme et alignez vos trois animaux.",
+"de": "Biete auf die ruhigere Gruppe und reihe deine drei Tiere auf.",
+"ru": "Делайте ставки на более тихую группу и выстройте в ряд трёх своих животных.",
+"ka": "დადე ფსონი უფრო მშვიდ ჯგუფზე და ააწყვე სამი ცხოველი ერთ ხაზზე.",
+"zh_CN": "竞拍较安静的一组，把你的三只动物连成一线。"
+},
+"Gem Black Market": {
+"ja": "ジェムブラックマーケット",
+"ko": "보석 암시장",
+"es": "Mercado Negro de Gemas",
+"fr": "Marché Noir des Gemmes",
+"de": "Edelstein-Schwarzmarkt",
+"ru": "Чёрный рынок самоцветов",
+"ka": "ძვირფასი ქვების შავი ბაზარი",
+"zh_CN": "宝石黑市"
+},
+"Gem Black Market.": {
+"ja": "ジェムブラックマーケット。",
+"ko": "보석 암시장.",
+"es": "Mercado Negro de Gemas.",
+"fr": "Marché Noir des Gemmes.",
+"de": "Edelstein-Schwarzmarkt.",
+"ru": "Чёрный рынок самоцветов.",
+"ka": "ძვირფასი ქვების შავი ბაზარი.",
+"zh_CN": "宝石黑市。"
+},
+"Swap your hidden card toward the gems the buyers want. Your final score is multiplied by a manitto you do not know.": {
+"ja": "隠したカードを買い手の望む宝石へ寄せる。最終得点は知らないマニットの倍率で掛けられる。",
+"ko": "숨긴 카드를 구매자가 원하는 보석 쪽으로 바꾼다. 최종 점수는 모르는 마니또의 배수로 곱해진다.",
+"es": "Cambia tu carta oculta hacia las gemas que quieren los compradores. Tu puntuación final se multiplica por un manitto que no conoces.",
+"fr": "Orientez votre carte cachée vers les gemmes que veulent les acheteurs. Votre score final est multiplié par un manitto que vous ne connaissez pas.",
+"de": "Tausche deine verdeckte Karte zu den Edelsteinen, die die Käufer wollen. Dein Endergebnis wird mit einem dir unbekannten Manitto multipliziert.",
+"ru": "Меняйте скрытую карту в сторону самоцветов, нужных покупателям. Итог умножается на манитто, которого вы не знаете.",
+"ka": "შენი დაფარული კარტი გადაიტანე იმ ქვებისკენ, რომლებიც მყიდველებს უნდათ. საბოლოო ქულა მრავლდება შენთვის უცნობ მანიტოზე.",
+"zh_CN": "把你的暗牌换向买家想要的宝石。你的最终得分要乘以一位你不认识的守护者的倍数。"
+},
+"Gradation": {
+"ja": "グラデーション",
+"ko": "그라데이션",
+"es": "Gradación",
+"fr": "Dégradé",
+"de": "Abstufung",
+"ru": "Градация",
+"ka": "გრადაცია",
+"zh_CN": "渐变"
+},
+"Gradation.": {
+"ja": "グラデーション。",
+"ko": "그라데이션.",
+"es": "Gradación.",
+"fr": "Dégradé.",
+"de": "Abstufung.",
+"ru": "Градация.",
+"ka": "გრადაცია.",
+"zh_CN": "渐变。"
+},
+"Seven cups, darker at both ends. Hide your cubes in them in rising order, then lead or answer one cup per round. The higher number takes the point.": {
+"ja": "七つのカップは両端ほど濃い。数字を昇順に隠し、毎ラウンド一つのカップを出すか応じる。大きい数字が得点する。",
+"ko": "양 끝이 더 진한 컵 일곱 개. 큐브를 오름차순으로 숨기고, 매 라운드 컵 하나를 내거나 응답한다. 높은 숫자가 점수를 얻는다.",
+"es": "Siete copas, más oscuras en los extremos. Esconde tus cubos en orden creciente, y en cada ronda lidera o responde con una copa. El número mayor se lleva el punto.",
+"fr": "Sept coupes, plus sombres aux deux extrémités. Cachez vos cubes dedans par ordre croissant, puis menez ou répondez avec une coupe par manche. Le plus grand nombre prend le point.",
+"de": "Sieben Becher, an beiden Enden dunkler. Versteckt eure Würfel darin in aufsteigender Reihenfolge und spielt pro Runde einen Becher aus oder antwortet. Die höhere Zahl bekommt den Punkt.",
+"ru": "Семь чашек, темнее по краям. Прячьте в них кубики по возрастанию, затем в каждом раунде ходите или отвечайте одной чашкой. Большее число берёт очко.",
+"ka": "შვიდი ჭიქა, ორივე ბოლოში უფრო მუქი. დამალე კუბიკები მათში ზრდადობით, შემდეგ ყოველ რაუნდში გაიტანე ან უპასუხე ერთი ჭიქით. მეტი რიცხვი იღებს ქულას.",
+"zh_CN": "七个杯子，两端更深。按递增顺序把方块藏进去，每轮出一个杯子或应对一个杯子。数字大的得分。"
+},
+"Heavy 13": {
+"ja": "ヘビー13",
+"ko": "헤비 13",
+"es": "Pesado 13",
+"fr": "Lourd 13",
+"de": "Schwer 13",
+"ru": "Тяжёлые 13",
+"ka": "მძიმე 13",
+"zh_CN": "沉重的13"
+},
+"Heavy 13.": {
+"ja": "ヘビー13。",
+"ko": "헤비 13.",
+"es": "Pesado 13.",
+"fr": "Lourd 13.",
+"de": "Schwer 13.",
+"ru": "Тяжёлые 13.",
+"ka": "მძიმე 13.",
+"zh_CN": "沉重的13。"
+},
+"Place rock cubes on three stands. Whoever pushes a stand past 13 takes every cube on it as penalty points.": {
+"ja": "三つの台に岩のキューブを置く。13を超えさせた者が、その台の全キューブを罰点として受ける。",
+"ko": "세 개의 받침대에 바위 큐브를 놓는다. 13을 넘긴 사람이 그 받침대의 모든 큐브를 벌점으로 가져간다.",
+"es": "Coloca cubos de roca en tres soportes. Quien haga pasar de 13 un soporte se lleva todos sus cubos como puntos de penalización.",
+"fr": "Placez des cubes de roche sur trois supports. Celui qui fait dépasser 13 à un support prend tous ses cubes en points de pénalité.",
+"de": "Setze Felswürfel auf drei Ständer. Wer einen Ständer über 13 treibt, nimmt alle Würfel darauf als Strafpunkte.",
+"ru": "Кладите кубики-камни на три подставки. Кто загонит подставку выше 13, забирает все её кубики как штрафные очки.",
+"ka": "დადე კლდის კუბიკები სამ სადგამზე. ვინც სადგამს 13-ს გადააცილებს, მასზე ყველა კუბიკს ჯარიმის ქულად იღებს.",
+"zh_CN": "把岩石方块放到三个架子上。谁让某个架子超过13，谁就把架子上所有方块当作罚分。"
+},
+"Hexagon": {
+"ja": "ヘキサゴン",
+"ko": "헥사곤",
+"es": "Hexágono",
+"fr": "Hexagone",
+"de": "Hexagon",
+"ru": "Гексагон",
+"ka": "ჰექსაგონი",
+"zh_CN": "六边形"
+},
+"Hexagon.": {
+"ja": "ヘキサゴン。",
+"ko": "헥사곤.",
+"es": "Hexágono.",
+"fr": "Hexagone.",
+"de": "Hexagon.",
+"ru": "Гексагон.",
+"ka": "ჰექსაგონი.",
+"zh_CN": "六边形。"
+},
+"Memorise 19 numbers. After the board flips, name the lines of three that add up to the target.": {
+"ja": "19個の数字を覚える。盤が裏返った後、合計が目標になる三つの並びを答える。",
+"ko": "숫자 19개를 외운다. 판이 뒤집힌 뒤 합이 목표가 되는 세 칸 줄을 맞힌다.",
+"es": "Memoriza 19 números. Tras girar el tablero, nombra las líneas de tres que suman el objetivo.",
+"fr": "Mémorisez 19 nombres. Une fois le plateau retourné, nommez les lignes de trois dont la somme atteint la cible.",
+"de": "Merke dir 19 Zahlen. Nenne nach dem Umdrehen des Bretts die Dreierlinien, die die Zielsumme ergeben.",
+"ru": "Запомните 19 чисел. Когда доска перевернётся, назовите линии из трёх, дающие в сумме цель.",
+"ka": "დაიმახსოვრე 19 რიცხვი. დაფის შებრუნების შემდეგ დაასახელე სამეულის ხაზები, რომელთა ჯამი სამიზნეა.",
+"zh_CN": "记住19个数字。棋盘翻面后，说出和等于目标的三格连线。"
+},
+"Hidden Five": {
+"ja": "ヒドゥンファイブ",
+"ko": "히든 파이브",
+"es": "Cinco Ocultas",
+"fr": "Cinq Cachés",
+"de": "Versteckte Fünf",
+"ru": "Скрытая пятёрка",
+"ka": "დაფარული ხუთეული",
+"zh_CN": "隐藏五子"
+},
+"Hidden Five.": {
+"ja": "ヒドゥンファイブ。",
+"ko": "히든 파이브.",
+"es": "Cinco Ocultas.",
+"fr": "Cinq Cachés.",
+"de": "Versteckte Fünf.",
+"ru": "Скрытая пятёрка.",
+"ka": "დაფარული ხუთეული.",
+"zh_CN": "隐藏五子。"
+},
+"Five in a row, but every stone looks alike underneath. Remember which are yours.": {
+"ja": "五目並べだが、石は裏から見ると全て同じ。自分の石を覚えておく。",
+"ko": "오목이지만 돌의 뒷면은 모두 똑같다. 내 돌을 기억해야 한다.",
+"es": "Cinco en raya, pero todas las fichas se ven iguales por debajo. Recuerda cuáles son tuyas.",
+"fr": "Cinq en ligne, mais toutes les pierres se ressemblent dessous. Souvenez-vous des vôtres.",
+"de": "Fünf in einer Reihe, aber alle Steine sehen unten gleich aus. Merke dir, welche deine sind.",
+"ru": "Пять в ряд, но снизу все камни одинаковы. Запомните, какие ваши.",
+"ka": "ხუთი ერთ რიგში, მაგრამ ქვემოდან ყველა ქვა ერთნაირად გამოიყურება. დაიმახსოვრე, რომელია შენი.",
+"zh_CN": "五子连珠，但所有棋子底面看起来都一样。记住哪些是你的。"
+},
+"Hit or Stay": {
+"ja": "ヒット・オア・ステイ",
+"ko": "히트 오어 스테이",
+"es": "Pedir o Plantarse",
+"fr": "Tirer ou Rester",
+"de": "Ziehen oder Bleiben",
+"ru": "Брать или стоять",
+"ka": "აიღე თუ გაჩერდი",
+"zh_CN": "要牌还是停牌"
+},
+"Hit or Stay.": {
+"ja": "ヒット・オア・ステイ。",
+"ko": "히트 오어 스테이.",
+"es": "Pedir o Plantarse.",
+"fr": "Tirer ou Rester.",
+"de": "Ziehen oder Bleiben.",
+"ru": "Брать или стоять.",
+"ka": "აიღე თუ გაჩერდი.",
+"zh_CN": "要牌还是停牌。"
+},
+"Bet on your cards, draw more or stop, and finish closest to the limit without going over.": {
+"ja": "手札に賭け、引くか止めるかを選び、超えずに上限に最も近づく。",
+"ko": "카드에 베팅하고, 더 뽑거나 멈춰서 넘기지 않고 한도에 가장 가깝게 끝낸다.",
+"es": "Apuesta por tus cartas, roba más o párate, y acaba lo más cerca del límite sin pasarte.",
+"fr": "Pariez sur vos cartes, tirez encore ou arrêtez-vous, et finissez au plus près de la limite sans la dépasser.",
+"de": "Wette auf deine Karten, ziehe weiter oder halte an und ende so nah wie möglich am Limit, ohne es zu überschreiten.",
+"ru": "Ставьте на свои карты, берите ещё или остановитесь и закончите как можно ближе к лимиту, не превысив его.",
+"ka": "დადე ფსონი შენს კარტებზე, აიღე კიდევ ან გაჩერდი და დაასრულე ლიმიტთან რაც შეიძლება ახლოს, გადაჭარბების გარეშე.",
+"zh_CN": "对你的牌下注，继续抽牌或停下，以不超过上限且最接近上限收场。"
+},
+"House Rules Race": {
+"ja": "ハウスルールレース",
+"ko": "하우스 룰 레이스",
+"es": "Carrera de Reglas de Casa",
+"fr": "Course aux Règles de la Maison",
+"de": "Hausregel-Rennen",
+"ru": "Гонка домашних правил",
+"ka": "სახლის წესების რბოლა",
+"zh_CN": "家规竞速"
+},
+"House Rules Race.": {
+"ja": "ハウスルールレース。",
+"ko": "하우스 룰 레이스.",
+"es": "Carrera de Reglas de Casa.",
+"fr": "Course aux Règles de la Maison.",
+"de": "Hausregel-Rennen.",
+"ru": "Гонка домашних правил.",
+"ka": "სახლის წესების რბოლა.",
+"zh_CN": "家规竞速。"
+},
+"A twenty-space circuit. Each player registers one personal rule from a menu of legal official-block sentences. The shortest rule starts.": {
+"ja": "二十マスの周回。各自がメニューから公式風の個人ルールを一つ登録する。最も短いルールが先手。",
+"ko": "스무 칸 순환 코스. 각자 공식 문장 형식의 개인 규칙 하나를 메뉴에서 등록한다. 가장 짧은 규칙이 먼저 시작한다.",
+"es": "Un circuito de veinte casillas. Cada jugador registra una regla personal de un menú de frases oficiales válidas. La regla más corta empieza.",
+"fr": "Un circuit de vingt cases. Chaque joueur enregistre une règle personnelle tirée d'un menu de phrases officielles valides. La règle la plus courte commence.",
+"de": "Ein Rundkurs mit zwanzig Feldern. Jeder wählt aus einem Menü gültiger offizieller Sätze eine persönliche Regel. Die kürzeste Regel beginnt.",
+"ru": "Круг из двадцати клеток. Каждый выбирает из меню допустимых официальных фраз одно личное правило. Начинает самое короткое.",
+"ka": "ოცი უჯრის წრე. თითოეული ირჩევს ერთ პირად წესს ოფიციალური ფრაზების მენიუდან. უმოკლესი წესი იწყებს.",
+"zh_CN": "二十格的环形赛道。每人从合法的官方句式菜单中登记一条个人规则。最短的规则先手。"
+},
+"The Number Hunt": {
+"ja": "ナンバーハント",
+"ko": "넘버 헌트",
+"es": "La Caza del Número",
+"fr": "La Chasse au Numéro",
+"de": "Die Zahlenjagd",
+"ru": "Охота за числом",
+"ka": "რიცხვის ნადირობა",
+"zh_CN": "数字猎手"
+},
+"The Number Hunt.": {
+"ja": "ナンバーハント。",
+"ko": "넘버 헌트.",
+"es": "La Caza del Número.",
+"fr": "La Chasse au Numéro.",
+"de": "Die Zahlenjagd.",
+"ru": "Охота за числом.",
+"ka": "რიცხვის ნადირობა.",
+"zh_CN": "数字猎手。"
+},
+"Nobody knows their own number. Meet, trade tickets, and work it out before anyone works out yours.": {
+"ja": "自分の数字は誰にも分からない。会ってチケットを交換し、他人に先に自分のを見破られる前に突き止める。",
+"ko": "아무도 자기 숫자를 모른다. 만나서 티켓을 바꾸고, 남이 내 것을 알아내기 전에 내 숫자를 알아낸다.",
+"es": "Nadie conoce su propio número. Reuníos, intercambiad boletos y descubridlo antes de que descubran el vuestro.",
+"fr": "Personne ne connaît son propre numéro. Rencontrez-vous, échangez des tickets et trouvez le vôtre avant qu'on trouve le vôtre.",
+"de": "Niemand kennt die eigene Zahl. Trefft euch, tauscht Tickets und findet sie heraus, bevor jemand eure findet.",
+"ru": "Никто не знает своего числа. Встречайтесь, меняйтесь билетами и узнайте своё, прежде чем узнают ваше.",
+"ka": "საკუთარი რიცხვი არავინ იცის. შეხვდით, გაცვალეთ ბილეთები და გაიგეთ თქვენი, სანამ თქვენსას გაიგებენ.",
+"zh_CN": "没人知道自己的数字。碰面、交换号码牌，在别人算出你的之前算出自己的。"
+},
+"Hidden Word": {
+"ja": "ヒドゥンワード",
+"ko": "히든 워드",
+"es": "Palabra Oculta",
+"fr": "Mot Caché",
+"de": "Verstecktes Wort",
+"ru": "Скрытое слово",
+"ka": "დაფარული სიტყვა",
+"zh_CN": "隐藏词语"
+},
+"Hidden Word.": {
+"ja": "ヒドゥンワード。",
+"ko": "히든 워드.",
+"es": "Palabra Oculta.",
+"fr": "Mot Caché.",
+"de": "Verstecktes Wort.",
+"ru": "Скрытое слово.",
+"ka": "დაფარული სიტყვა.",
+"zh_CN": "隐藏词语。"
+},
+"Give clues to your hidden noun. A machine scores every clue, and the others try to name the word.": {
+"ja": "隠された名詞へのヒントを出す。機械が全てのヒントを採点し、他の人が単語を当てる。",
+"ko": "숨겨진 명사에 대한 힌트를 준다. 기계가 모든 힌트를 채점하고, 다른 사람들이 단어를 맞힌다.",
+"es": "Da pistas sobre tu sustantivo oculto. Una máquina puntúa cada pista y los demás intentan adivinar la palabra.",
+"fr": "Donnez des indices sur votre nom caché. Une machine note chaque indice, et les autres tentent de trouver le mot.",
+"de": "Gib Hinweise auf dein verborgenes Nomen. Eine Maschine bewertet jeden Hinweis, die anderen raten das Wort.",
+"ru": "Давайте подсказки к загаданному существительному. Машина оценивает каждую подсказку, остальные пытаются назвать слово.",
+"ka": "მიეცი მინიშნებები შენს დაფარულ არსებით სახელზე. მანქანა თითოეულ მინიშნებას აფასებს, დანარჩენები სიტყვის გამოცნობას ცდილობენ.",
+"zh_CN": "为你隐藏的名词给出线索。机器给每条线索打分，其他人尝试猜出这个词。"
+},
+"Knight Run": {
+"ja": "ナイトラン",
+"ko": "나이트 런",
+"es": "Recorrido del Caballo",
+"fr": "Parcours du Cavalier",
+"de": "Springerlauf",
+"ru": "Ход коня",
+"ka": "ცხენის სვლა",
+"zh_CN": "骑士巡游"
+},
+"Knight Run.": {
+"ja": "ナイトラン。",
+"ko": "나이트 런.",
+"es": "Recorrido del Caballo.",
+"fr": "Parcours du Cavalier.",
+"de": "Springerlauf.",
+"ru": "Ход коня.",
+"ka": "ცხენის სვლა.",
+"zh_CN": "骑士巡游。"
+},
+"A knight's tour on three boards. Every square once, in sixty minutes.": {
+"ja": "三つの盤でのナイトツアー。六十分で全てのマスを一度ずつ。",
+"ko": "세 판 위의 나이트 투어. 육십 분 안에 모든 칸을 한 번씩.",
+"es": "Un recorrido de caballo en tres tableros. Cada casilla una vez, en sesenta minutos.",
+"fr": "Un tour du cavalier sur trois plateaux. Chaque case une fois, en soixante minutes.",
+"de": "Eine Springertour über drei Bretter. Jedes Feld einmal, in sechzig Minuten.",
+"ru": "Обход конём по трём доскам. Каждая клетка по разу за шестьдесят минут.",
+"ka": "ცხენის ტური სამ დაფაზე. თითო უჯრა ერთხელ, სამოც წუთში.",
+"zh_CN": "在三块棋盘上的骑士巡游。六十分钟内每格走一次。"
+},
+"Line of Four": {
+"ja": "ライン・オブ・フォー",
+"ko": "라인 오브 포",
+"es": "Línea de Cuatro",
+"fr": "Ligne de Quatre",
+"de": "Vierer-Linie",
+"ru": "Линия из четырёх",
+"ka": "ოთხის ხაზი",
+"zh_CN": "四连线"
+},
+"Line of Four.": {
+"ja": "ライン・オブ・フォー。",
+"ko": "라인 오브 포.",
+"es": "Línea de Cuatro.",
+"fr": "Ligne de Quatre.",
+"de": "Vierer-Linie.",
+"ru": "Линия из четырёх.",
+"ka": "ოთხის ხაზი.",
+"zh_CN": "四连线。"
+},
+"Four colours on a 4-by-4 board. Three contestants play a hidden fourth, the house.": {
+"ja": "4×4の盤に四色。三人の挑戦者が隠れた四人目、ハウスと対戦する。",
+"ko": "4x4 판 위의 네 가지 색. 세 명의 참가자가 숨은 네 번째, 하우스와 대결한다.",
+"es": "Cuatro colores en un tablero de 4 por 4. Tres concursantes juegan contra un cuarto oculto, la casa.",
+"fr": "Quatre couleurs sur un plateau de 4 par 4. Trois concurrents jouent contre un quatrième caché, la maison.",
+"de": "Vier Farben auf einem 4-mal-4-Brett. Drei Teilnehmer spielen gegen einen verdeckten vierten, das Haus.",
+"ru": "Четыре цвета на доске 4 на 4. Трое участников играют против скрытого четвёртого, казино.",
+"ka": "ოთხი ფერი 4-ზე-4 დაფაზე. სამი მონაწილე თამაშობს დაფარული მეოთხის, სახლის წინააღმდეგ.",
+"zh_CN": "4乘4棋盘上的四种颜色。三名参赛者对阵隐藏的第四方，也就是庄家。"
+},
+"Low Colour Counts": {
+"ja": "ローカラーカウンツ",
+"ko": "로우 컬러 카운츠",
+"es": "Cuentan los Colores Bajos",
+"fr": "Les Couleurs Basses Comptent",
+"de": "Niedrige Farben zählen",
+"ru": "Считаются низкие цвета",
+"ka": "დაბალი ფერები ითვლება",
+"zh_CN": "低色计数"
+},
+"Low Colour Counts.": {
+"ja": "ローカラーカウンツ。",
+"ko": "로우 컬러 카운츠.",
+"es": "Cuentan los Colores Bajos.",
+"fr": "Les Couleurs Basses Comptent.",
+"de": "Niedrige Farben zählen.",
+"ru": "Считаются низкие цвета.",
+"ka": "დაბალი ფერები ითვლება.",
+"zh_CN": "低色计数。"
+},
+"Sow the counters. Your score is how even your three colours are, not how high they are.": {
+"ja": "カウンターを撒く。得点は三色がどれだけ揃っているかで決まり、高さではない。",
+"ko": "카운터를 뿌린다. 점수는 세 색이 얼마나 고른가이며, 얼마나 높은가가 아니다.",
+"es": "Siembra las fichas. Tu puntuación es lo parejos que están tus tres colores, no lo altos.",
+"fr": "Semez les jetons. Votre score dépend de l'égalité de vos trois couleurs, pas de leur hauteur.",
+"de": "Streue die Zähler. Dein Ergebnis zeigt, wie ausgeglichen deine drei Farben sind, nicht wie hoch.",
+"ru": "Рассеивайте фишки. Ваш счёт показывает, насколько ровны ваши три цвета, а не насколько они высоки.",
+"ka": "მიმოფანტე ფიშკები. შენი ქულა გვიჩვენებს, რამდენად თანაბარია შენი სამი ფერი და არა რამდენად მაღალი.",
+"zh_CN": "撒下棋子。你的得分看三种颜色有多均衡，而不是有多高。"
+},
+"Lowest Alone": {
+"ja": "ロウエストアローン",
+"ko": "로웨스트 얼론",
+"es": "El Más Bajo Solo",
+"fr": "Le Plus Bas Seul",
+"de": "Allein am Niedrigsten",
+"ru": "Самый низкий в одиночку",
+"ka": "ყველაზე დაბალი მარტო",
+"zh_CN": "唯一最小"
+},
+"Lowest Alone.": {
+"ja": "ロウエストアローン。",
+"ko": "로웨스트 얼론.",
+"es": "El Más Bajo Solo.",
+"fr": "Le Plus Bas Seul.",
+"de": "Allein am Niedrigsten.",
+"ru": "Самый низкий в одиночку.",
+"ka": "ყველაზე დაბალი მარტო.",
+"zh_CN": "唯一最小。"
+},
+"Show two cards, play one. The lowest number nobody else played scores its value.": {
+"ja": "二枚を見せて一枚を出す。誰も出さなかった最小の数字がその値で得点する。",
+"ko": "카드 두 장을 보이고 한 장을 낸다. 아무도 내지 않은 가장 낮은 숫자가 그 값만큼 득점한다.",
+"es": "Muestra dos cartas y juega una. El número más bajo que nadie más jugó puntúa su valor.",
+"fr": "Montrez deux cartes, jouez-en une. Le plus petit nombre que personne d'autre n'a joué marque sa valeur.",
+"de": "Zeige zwei Karten, spiele eine. Die niedrigste Zahl, die sonst niemand gespielt hat, punktet mit ihrem Wert.",
+"ru": "Покажите две карты, сыграйте одну. Наименьшее число, которое никто больше не сыграл, приносит своё значение.",
+"ka": "აჩვენე ორი კარტი, ითამაშე ერთი. ყველაზე დაბალი რიცხვი, რომელიც სხვას არ უთამაშია, თავის ღირებულებას იღებს.",
+"zh_CN": "亮出两张牌，打出一张。没人打出的最小数字按其数值得分。"
+},
+"Mystery Stock Market": {
+"ja": "ミステリーストックマーケット",
+"ko": "미스터리 거래소",
+"es": "Bolsa Misteriosa",
+"fr": "Bourse Mystère",
+"de": "Geheimnisvolle Börse",
+"ru": "Загадочная биржа",
+"ka": "იდუმალი ბირჟა",
+"zh_CN": "神秘股市"
+},
+"Mystery Stock Market.": {
+"ja": "ミステリーストックマーケット。",
+"ko": "미스터리 거래소.",
+"es": "Bolsa Misteriosa.",
+"fr": "Bourse Mystère.",
+"de": "Geheimnisvolle Börse.",
+"ru": "Загадочная биржа.",
+"ka": "იდუმალი ბირჟა.",
+"zh_CN": "神秘股市。"
+},
+"Seven stocks, hidden price rules. Work out the rules and finish with the most assets.": {
+"ja": "七つの株と隠された価格ルール。ルールを見抜き、最も多い資産で終える。",
+"ko": "일곱 개 주식과 숨겨진 가격 규칙. 규칙을 알아내 가장 많은 자산으로 끝낸다.",
+"es": "Siete acciones con reglas de precio ocultas. Descubre las reglas y acaba con más activos.",
+"fr": "Sept actions aux règles de prix cachées. Découvrez les règles et finissez avec le plus d'actifs.",
+"de": "Sieben Aktien mit versteckten Preisregeln. Finde die Regeln heraus und beende das Spiel mit dem meisten Vermögen.",
+"ru": "Семь акций со скрытыми правилами цены. Разгадайте правила и закончите с наибольшими активами.",
+"ka": "შვიდი აქცია ფასის დაფარული წესებით. გამოიცანი წესები და დაასრულე ყველაზე მეტი აქტივებით.",
+"zh_CN": "七只股票，价格规则隐藏。找出规则，以最多的资产结束。"
+},
+"Monster Night": {
+"ja": "モンスターナイト",
+"ko": "몬스터 나이트",
+"es": "Noche de Monstruos",
+"fr": "Nuit des Monstres",
+"de": "Monsternacht",
+"ru": "Ночь монстров",
+"ka": "ურჩხულების ღამე",
+"zh_CN": "怪物之夜"
+},
+"Monster Night.": {
+"ja": "モンスターナイト。",
+"ko": "몬스터 나이트.",
+"es": "Noche de Monstruos.",
+"fr": "Nuit des Monstres.",
+"de": "Monsternacht.",
+"ru": "Ночь монстров.",
+"ka": "ურჩხულების ღამე.",
+"zh_CN": "怪物之夜。"
+},
+"Alliances, a queue of monsters, and last hits. Only a double-lined battlefield may be attacked.": {
+"ja": "同盟、モンスターの行列、そしてラストヒット。二重線の戦場だけが攻撃できる。",
+"ko": "동맹, 몬스터 행렬, 그리고 막타. 이중선 전장만 공격할 수 있다.",
+"es": "Alianzas, una cola de monstruos y últimos golpes. Solo se puede atacar un campo de doble línea.",
+"fr": "Alliances, file de monstres et derniers coups. Seul un champ de bataille à double ligne peut être attaqué.",
+"de": "Bündnisse, eine Schlange von Monstern und letzte Treffer. Nur ein doppelt umrandetes Schlachtfeld darf angegriffen werden.",
+"ru": "Союзы, очередь монстров и последние удары. Атаковать можно только поле с двойной линией.",
+"ka": "ალიანსები, ურჩხულების რიგი და ბოლო დარტყმები. თავდასხმა მხოლოდ ორმაგხაზიან ბრძოლის ველზე შეიძლება.",
+"zh_CN": "结盟、怪物队列和最后一击。只有双线战场可以被攻击。"
+},
+"Morris Duel": {
+"ja": "モリスデュエル",
+"ko": "모리스 듀얼",
+"es": "Duelo de Molino",
+"fr": "Duel de Morris",
+"de": "Mühle-Duell",
+"ru": "Дуэль мельницы",
+"ka": "მორისის დუელი",
+"zh_CN": "莫里斯对决"
+},
+"Morris Duel.": {
+"ja": "モリスデュエル。",
+"ko": "모리스 듀얼.",
+"es": "Duelo de Molino.",
+"fr": "Duel de Morris.",
+"de": "Mühle-Duell.",
+"ru": "Дуэль мельницы.",
+"ka": "მორისის დუელი.",
+"zh_CN": "莫里斯对决。"
+},
+"Nine counters each. Three in a line takes one of theirs. Lose a duel and you are done.": {
+"ja": "各九つのコマ。三つ並べると相手の一つを取る。デュエルに負ければ終わり。",
+"ko": "각자 말 아홉 개. 세 개를 한 줄로 만들면 상대 말 하나를 가져온다. 듀얼에서 지면 끝이다.",
+"es": "Nueve fichas cada uno. Tres en línea quitan una del rival. Pierde un duelo y estás fuera.",
+"fr": "Neuf pions chacun. Trois alignés en prennent un à l'adversaire. Perdez un duel et vous êtes éliminé.",
+"de": "Je neun Steine. Drei in einer Reihe nehmen einen gegnerischen. Wer ein Duell verliert, ist raus.",
+"ru": "По девять фишек. Три в ряд забирают одну фишку соперника. Проиграл дуэль и выбыл.",
+"ka": "თითოეულს ცხრა ფიშკა. ერთ ხაზზე სამი მოწინააღმდეგის ერთს იღებს. დუელის წაგებით გამოდიხარ.",
+"zh_CN": "每人九枚棋子。三子连线就吃掉对方一子。输掉对决就出局。"
+},
+"The Outbreak": {
+"ja": "アウトブレイク",
+"ko": "아웃브레이크",
+"es": "El Brote",
+"fr": "L'Épidémie",
+"de": "Der Ausbruch",
+"ru": "Вспышка",
+"ka": "აფეთქება",
+"zh_CN": "疫情爆发"
+},
+"The Outbreak.": {
+"ja": "アウトブレイク。",
+"ko": "아웃브레이크.",
+"es": "El Brote.",
+"fr": "L'Épidémie.",
+"de": "Der Ausbruch.",
+"ru": "Вспышка.",
+"ka": "აფეთქება.",
+"zh_CN": "疫情爆发。"
+},
+"Hidden roles, a spreading infection, and a circle of numbers.": {
+"ja": "隠された役職、広がる感染、数字の輪。",
+"ko": "숨겨진 역할, 퍼지는 감염, 숫자의 원.",
+"es": "Roles ocultos, una infección que se extiende y un círculo de números.",
+"fr": "Rôles cachés, infection qui se propage et cercle de nombres.",
+"de": "Verdeckte Rollen, eine sich ausbreitende Infektion und ein Zahlenkreis.",
+"ru": "Скрытые роли, распространяющаяся инфекция и круг чисел.",
+"ka": "დაფარული როლები, გავრცელებადი ინფექცია და რიცხვების წრე.",
+"zh_CN": "隐藏的身份、蔓延的感染和数字之环。"
+},
+"Blind Paths": {
+"ja": "ブラインドパス",
+"ko": "블라인드 패스",
+"es": "Caminos a Ciegas",
+"fr": "Chemins Aveugles",
+"de": "Blinde Pfade",
+"ru": "Слепые пути",
+"ka": "ბრმა ბილიკები",
+"zh_CN": "盲径"
+},
+"Blind Paths.": {
+"ja": "ブラインドパス。",
+"ko": "블라인드 패스.",
+"es": "Caminos a Ciegas.",
+"fr": "Chemins Aveugles.",
+"de": "Blinde Pfade.",
+"ru": "Слепые пути.",
+"ka": "ბრმა ბილიკები.",
+"zh_CN": "盲径。"
+},
+"Roll a six-colour cube toward the centre. Hidden rules are in force from the first move.": {
+"ja": "六色のキューブを中心へ転がす。隠しルールは最初の一手から有効。",
+"ko": "여섯 색 큐브를 중심으로 굴린다. 숨겨진 규칙은 첫 수부터 적용된다.",
+"es": "Rueda un cubo de seis colores hacia el centro. Hay reglas ocultas en vigor desde el primer movimiento.",
+"fr": "Faites rouler un cube à six couleurs vers le centre. Des règles cachées s'appliquent dès le premier coup.",
+"de": "Rolle einen Sechsfarbenwürfel zur Mitte. Versteckte Regeln gelten ab dem ersten Zug.",
+"ru": "Катите шестицветный куб к центру. Скрытые правила действуют с первого хода.",
+"ka": "გორე ექვსფერიანი კუბი ცენტრისკენ. დაფარული წესები პირველივე სვლიდან მოქმედებს.",
+"zh_CN": "把六色方块滚向中心。隐藏规则从第一步起就生效。"
+},
+"Masked Patrol": {
+"ja": "マスクドパトロール",
+"ko": "마스크드 패트롤",
+"es": "Patrulla Enmascarada",
+"fr": "Patrouille Masquée",
+"de": "Maskierte Patrouille",
+"ru": "Маскированный патруль",
+"ka": "ნიღბიანი პატრული",
+"zh_CN": "蒙面巡逻"
+},
+"Masked Patrol.": {
+"ja": "マスクドパトロール。",
+"ko": "마스크드 패트롤.",
+"es": "Patrulla Enmascarada.",
+"fr": "Patrouille Masquée.",
+"de": "Maskierte Patrouille.",
+"ru": "Маскированный патруль.",
+"ka": "ნიღბიანი პატრული.",
+"zh_CN": "蒙面巡逻。"
+},
+"Thieves take hidden Pieces from the lines. Two of the officers are with them.": {
+"ja": "泥棒たちは列から隠されたピースを奪う。警官のうち二人は彼らの味方。",
+"ko": "도둑들이 줄에서 숨겨진 피스를 훔친다. 경찰 중 두 명은 그들과 한편이다.",
+"es": "Los ladrones sacan Piezas ocultas de las filas. Dos de los agentes están con ellos.",
+"fr": "Les voleurs prennent des Pièces cachées dans les files. Deux des agents sont avec eux.",
+"de": "Diebe nehmen verdeckte Teile aus den Reihen. Zwei der Beamten stehen auf ihrer Seite.",
+"ru": "Воры забирают скрытые фишки из рядов. Двое из офицеров заодно с ними.",
+"ka": "ქურდები რიგებიდან დაფარულ ნაწილებს იღებენ. ორი ოფიცერი მათთანაა.",
+"zh_CN": "小偷从队列中拿走隐藏的筹码。其中两名警官与他们是一伙的。"
+},
+"Point Gomoku": {
+"ja": "ポイント五目",
+"ko": "포인트 오목",
+"es": "Gomoku de Puntos",
+"fr": "Gomoku à Points",
+"de": "Punkt-Gomoku",
+"ru": "Точечное го-моку",
+"ka": "წერტილოვანი გომოკუ",
+"zh_CN": "点点五子棋"
+},
+"Point Gomoku.": {
+"ja": "ポイント五目。",
+"ko": "포인트 오목.",
+"es": "Gomoku de Puntos.",
+"fr": "Gomoku à Points.",
+"de": "Punkt-Gomoku.",
+"ru": "Точечное го-моку.",
+"ka": "წერტილოვანი გომოკუ.",
+"zh_CN": "点点五子棋。"
+},
+"Two players. The selector marks three points, both bid points in secret, the higher bid places a stone.": {
+"ja": "二人対戦。選ぶ側が三点に印を付け、両者が秘密で入札し、高い方が石を置く。",
+"ko": "두 명이 대결한다. 선택자가 세 점을 표시하고, 둘 다 비공개로 입찰하며, 높게 건 쪽이 돌을 놓는다.",
+"es": "Dos jugadores. El selector marca tres puntos, ambos pujan en secreto y la puja más alta coloca una piedra.",
+"fr": "Deux joueurs. Le sélecteur marque trois points, les deux enchérissent en secret, et la plus haute enchère pose une pierre.",
+"de": "Zwei Spieler. Der Wähler markiert drei Punkte, beide bieten heimlich, das höhere Gebot setzt einen Stein.",
+"ru": "Двое игроков. Выбирающий отмечает три точки, оба тайно делают ставки, и кто поставил больше, кладёт камень.",
+"ka": "ორი მოთამაშე. შემრჩევი სამ წერტილს ნიშნავს, ორივე ფარულად დებს ფსონს, უფრო მაღალი ფსონის მქონე ქვას დებს.",
+"zh_CN": "两名玩家。选择者标出三个点，双方秘密出价，出价高的一方落子。"
+},
+"Piggy Bank": {
+"ja": "ピギーバンク",
+"ko": "돼지저금통",
+"es": "Hucha",
+"fr": "Tirelire",
+"de": "Sparschwein",
+"ru": "Копилка",
+"ka": "ღორკუჭა",
+"zh_CN": "存钱罐"
+},
+"Piggy Bank.": {
+"ja": "ピギーバンク。",
+"ko": "돼지저금통.",
+"es": "Hucha.",
+"fr": "Tirelire.",
+"de": "Sparschwein.",
+"ru": "Копилка.",
+"ka": "ღორკუჭა.",
+"zh_CN": "存钱罐。"
+},
+"Add coins to a bank and pass it on. The receiver states how many coins of one colour it holds. Doubt a wrong count to win a point.": {
+"ja": "貯金箱にコインを足して渡す。受け取った側は一色のコイン数を宣言する。誤りを疑えば一点。",
+"ko": "저금통에 동전을 넣고 넘긴다. 받은 사람은 한 색 동전의 개수를 말한다. 틀린 개수를 의심하면 1점을 얻는다.",
+"es": "Añade monedas a una hucha y pásala. Quien la recibe indica cuántas monedas de un color contiene. Duda de un recuento erróneo para ganar un punto.",
+"fr": "Ajoutez des pièces à une tirelire et passez-la. Le receveur annonce combien elle contient de pièces d'une couleur. Doutez d'un compte faux pour gagner un point.",
+"de": "Lege Münzen ins Sparschwein und gib es weiter. Der Empfänger nennt, wie viele Münzen einer Farbe darin sind. Zweifle eine falsche Zahl an und gewinne einen Punkt.",
+"ru": "Добавляйте монеты в копилку и передавайте дальше. Получатель называет, сколько в ней монет одного цвета. Усомнитесь в неверном счёте и получите очко.",
+"ka": "ჩაამატე მონეტები ღორკუჭაში და გადაეცი. მიმღები ასახელებს, რამდენი ერთი ფერის მონეტაა მასში. ეჭვი შეიტანე არასწორ დათვლაზე და მიიღე ქულა.",
+"zh_CN": "往存钱罐里加硬币并传下去。接收者说出其中某种颜色硬币的数量。质疑错误的数量可得一分。"
+},
+"Question and Truth": {
+"ja": "質問と真実",
+"ko": "질문과 진실",
+"es": "Pregunta y Verdad",
+"fr": "Question et Vérité",
+"de": "Frage und Wahrheit",
+"ru": "Вопрос и правда",
+"ka": "კითხვა და სიმართლე",
+"zh_CN": "问题与真相"
+},
+"Question and Truth.": {
+"ja": "質問と真実。",
+"ko": "질문과 진실.",
+"es": "Pregunta y Verdad.",
+"fr": "Question et Vérité.",
+"de": "Frage und Wahrheit.",
+"ru": "Вопрос и правда.",
+"ka": "კითხვა და სიმართლე.",
+"zh_CN": "问题与真相。"
+},
+"Arrange eight cards. Bid tokens to ask a fixed question, or to name the opponent's ranks.": {
+"ja": "八枚のカードを並べる。トークンを入札して定型の質問をするか、相手の順位を言い当てる。",
+"ko": "카드 여덟 장을 배열한다. 토큰을 걸고 정해진 질문을 하거나 상대의 순위를 맞힌다.",
+"es": "Ordena ocho cartas. Puja fichas para hacer una pregunta fija o para nombrar los rangos del rival.",
+"fr": "Disposez huit cartes. Misez des jetons pour poser une question fixe ou pour nommer les rangs de l'adversaire.",
+"de": "Ordne acht Karten. Biete Marken, um eine feste Frage zu stellen oder die Ränge des Gegners zu nennen.",
+"ru": "Расположите восемь карт. Ставьте жетоны, чтобы задать фиксированный вопрос или назвать ранги соперника.",
+"ka": "დაალაგე რვა კარტი. დადე ჟეტონები, რომ დასვა ფიქსირებული შეკითხვა ან დაასახელო მოწინააღმდეგის რანგები.",
+"zh_CN": "排列八张牌。出价代币来提出固定问题，或说出对手的排名。"
+},
+"Russian Roulette": {
+"ja": "ロシアンルーレット",
+"ko": "러시안 룰렛",
+"es": "Ruleta Rusa",
+"fr": "Roulette Russe",
+"de": "Russisches Roulette",
+"ru": "Русская рулетка",
+"ka": "რუსული რულეტკა",
+"zh_CN": "俄罗斯轮盘"
+},
+"Russian Roulette.": {
+"ja": "ロシアンルーレット。",
+"ko": "러시안 룰렛.",
+"es": "Ruleta Rusa.",
+"fr": "Roulette Russe.",
+"de": "Russisches Roulette.",
+"ru": "Русская рулетка.",
+"ka": "რუსული რულეტკა.",
+"zh_CN": "俄罗斯轮盘。"
+},
+"Spend credits to check, turn or tamper with the gun. When three players have no credits left, the trigger is pulled.": {
+"ja": "クレジットで銃の確認、回転、細工をする。三人のクレジットが尽きたら引き金が引かれる。",
+"ko": "크레딧으로 총을 확인하거나 돌리거나 조작한다. 세 명의 크레딧이 바닥나면 방아쇠가 당겨진다.",
+"es": "Gasta créditos para comprobar, girar o manipular el arma. Cuando tres jugadores se quedan sin créditos, se aprieta el gatillo.",
+"fr": "Dépensez des crédits pour vérifier, tourner ou trafiquer l'arme. Quand trois joueurs n'ont plus de crédits, la gâchette est pressée.",
+"de": "Gib Kredite aus, um die Waffe zu prüfen, zu drehen oder zu manipulieren. Wenn drei Spieler keine Kredite mehr haben, wird abgedrückt.",
+"ru": "Тратьте кредиты, чтобы проверить, прокрутить или подправить револьвер. Когда у троих кончатся кредиты, нажимают на спуск.",
+"ka": "დახარჯე კრედიტები იარაღის შესამოწმებლად, დასატრიალებლად ან დასაზიანებლად. როცა სამ მოთამაშეს კრედიტები არ დარჩება, ჩახმახი იწევა.",
+"zh_CN": "花费点数来检查、转动或改动手枪。当三名玩家点数用尽，就扣动扳机。"
+},
+"Secret Code": {
+"ja": "シークレットコード",
+"ko": "시크릿 코드",
+"es": "Código Secreto",
+"fr": "Code Secret",
+"de": "Geheimcode",
+"ru": "Секретный код",
+"ka": "საიდუმლო კოდი",
+"zh_CN": "秘密密码"
+},
+"Secret Code.": {
+"ja": "シークレットコード。",
+"ko": "시크릿 코드.",
+"es": "Código Secreto.",
+"fr": "Code Secret.",
+"de": "Geheimcode.",
+"ru": "Секретный код.",
+"ka": "საიდუმლო კოდი.",
+"zh_CN": "秘密密码。"
+},
+"Twenty-six cards, A to Z, each with a number, a colour and a suit. Find the four letters, in alphabetical order, that meet every condition, then buzz and answer.": {
+"ja": "AからZの二十六枚、それぞれ数字、色、スートを持つ。全条件を満たす四文字をアルファベット順に見つけ、ボタンを押して答える。",
+"ko": "A부터 Z까지 스물여섯 장, 각각 숫자, 색, 무늬가 있다. 모든 조건에 맞는 네 글자를 알파벳 순으로 찾아 버저를 누르고 답한다.",
+"es": "Veintiséis cartas, de la A a la Z, cada una con número, color y palo. Encuentra las cuatro letras, en orden alfabético, que cumplen todas las condiciones; pulsa y responde.",
+"fr": "Vingt-six cartes, de A à Z, chacune avec un nombre, une couleur et une enseigne. Trouvez les quatre lettres, par ordre alphabétique, qui remplissent toutes les conditions, puis buzzez et répondez.",
+"de": "Sechsundzwanzig Karten von A bis Z, jede mit Zahl, Farbe und Zeichen. Finde die vier Buchstaben in alphabetischer Reihenfolge, die alle Bedingungen erfüllen, dann buzzere und antworte.",
+"ru": "Двадцать шесть карт от A до Z, на каждой число, цвет и масть. Найдите четыре буквы в алфавитном порядке, подходящие под все условия, затем нажмите и ответьте.",
+"ka": "ოცდაექვსი კარტი A-დან Z-მდე, თითოეულზე რიცხვი, ფერი და ნიშანი. იპოვე ოთხი ასო ანბანური თანმიმდევრობით, რომლებიც ყველა პირობას აკმაყოფილებს, შემდეგ დააჭირე და უპასუხე.",
+"zh_CN": "从A到Z共二十六张牌，每张有数字、颜色和花色。按字母顺序找出满足所有条件的四个字母，然后按铃作答。"
+},
+"Snipe Poker": {
+"ja": "スナイプポーカー",
+"ko": "스나이프 포커",
+"es": "Póker Francotirador",
+"fr": "Poker du Tireur",
+"de": "Scharfschützen-Poker",
+"ru": "Снайперский покер",
+"ka": "სნაიპერ პოკერი",
+"zh_CN": "狙击扑克"
+},
+"Snipe Poker.": {
+"ja": "スナイプポーカー。",
+"ko": "스나이프 포커.",
+"es": "Póker Francotirador.",
+"fr": "Poker du Tireur.",
+"de": "Scharfschützen-Poker.",
+"ru": "Снайперский покер.",
+"ka": "სნაიპერ პოკერი.",
+"zh_CN": "狙击扑克。"
+},
+"Two cards each, four on the table. Name the exact hand you want thrown out.": {
+"ja": "各自二枚、場に四枚。捨てさせたい役を正確に指名する。",
+"ko": "각자 카드 두 장, 테이블에 네 장. 버리게 하고 싶은 패를 정확히 지목한다.",
+"es": "Dos cartas cada uno, cuatro en la mesa. Nombra la mano exacta que quieres que descarten.",
+"fr": "Deux cartes chacun, quatre sur la table. Nommez la main exacte que vous voulez voir écartée.",
+"de": "Je zwei Karten, vier auf dem Tisch. Nenne die genaue Hand, die ausscheiden soll.",
+"ru": "По две карты у каждого, четыре на столе. Назовите точную комбинацию, которую хотите выбить.",
+"ka": "თითოეულს ორი კარტი, მაგიდაზე ოთხი. დაასახელე ზუსტი ხელი, რომლის გადაგდებაც გინდა.",
+"zh_CN": "每人两张牌，桌上四张。说出你想让对方弃掉的确切牌型。"
+},
+"Three Squares": {
+"ja": "スリースクエア",
+"ko": "세 개의 사각형",
+"es": "Tres Cuadrados",
+"fr": "Trois Carrés",
+"de": "Drei Quadrate",
+"ru": "Три квадрата",
+"ka": "სამი კვადრატი",
+"zh_CN": "三个方块"
+},
+"Three Squares.": {
+"ja": "スリースクエア。",
+"ko": "세 개의 사각형.",
+"es": "Tres Cuadrados.",
+"fr": "Trois Carrés.",
+"de": "Drei Quadrate.",
+"ru": "Три квадрата.",
+"ka": "სამი კვადრატი.",
+"zh_CN": "三个方块。"
+},
+"Ten tiles, one target. Name three that make it before anyone else does.": {
+"ja": "十枚のタイル、一つの目標。誰よりも早く、作れる三枚を挙げる。",
+"ko": "타일 열 장과 목표 하나. 다른 사람보다 먼저 목표를 만드는 세 장을 말한다.",
+"es": "Diez fichas, un objetivo. Nombra tres que lo formen antes que nadie.",
+"fr": "Dix tuiles, une cible. Nommez-en trois qui la forment avant les autres.",
+"de": "Zehn Plättchen, ein Ziel. Nenne drei, die es ergeben, bevor es ein anderer tut.",
+"ru": "Десять плиток, одна цель. Назовите три, дающие её, раньше остальных.",
+"ka": "ათი ფილა, ერთი სამიზნე. სხვაზე ადრე დაასახელე სამი, რომელიც მას ქმნის.",
+"zh_CN": "十块牌，一个目标。抢在别人之前说出能凑成目标的三块。"
+},
+"Target Twenty": {
+"ja": "ターゲット20",
+"ko": "타깃 트웬티",
+"es": "Objetivo Veinte",
+"fr": "Cible Vingt",
+"de": "Zielzwanzig",
+"ru": "Цель двадцать",
+"ka": "სამიზნე ოცი",
+"zh_CN": "目标二十"
+},
+"Target Twenty.": {
+"ja": "ターゲット20。",
+"ko": "타깃 트웬티.",
+"es": "Objetivo Veinte.",
+"fr": "Cible Vingt.",
+"de": "Zielzwanzig.",
+"ru": "Цель двадцать.",
+"ka": "სამიზნე ოცი.",
+"zh_CN": "目标二十。"
+},
+"Build a sum close to twenty or close to one, and bet that nobody builds closer.": {
+"ja": "20か1に近い合計を作り、誰も自分より近く作れないことに賭ける。",
+"ko": "20 또는 1에 가까운 합을 만들고, 아무도 더 가깝게 만들지 못한다는 데 건다.",
+"es": "Forma una suma cercana a veinte o a uno, y apuesta a que nadie la forma más cerca.",
+"fr": "Bâtissez une somme proche de vingt ou de un, et pariez que personne ne fera plus près.",
+"de": "Bilde eine Summe nahe zwanzig oder nahe eins und wette, dass niemand näher kommt.",
+"ru": "Составьте сумму, близкую к двадцати или к единице, и ставьте, что ближе никто не составит.",
+"ka": "შექმენი ჯამი ოცთან ან ერთთან ახლოს და დადე ფსონი, რომ ვერავინ შექმნის უფრო ახლოს.",
+"zh_CN": "凑出接近二十或接近一的和，并押没有人能凑得更近。"
+},
+"Tigers and Goats": {
+"ja": "タイガー・アンド・ゴート",
+"ko": "호랑이와 염소",
+"es": "Tigres y Cabras",
+"fr": "Tigres et Chèvres",
+"de": "Tiger und Ziegen",
+"ru": "Тигры и козы",
+"ka": "ვეფხვები და თხები",
+"zh_CN": "老虎与山羊"
+},
+"Tigers and Goats.": {
+"ja": "タイガー・アンド・ゴート。",
+"ko": "호랑이와 염소.",
+"es": "Tigres y Cabras.",
+"fr": "Tigres et Chèvres.",
+"de": "Tiger und Ziegen.",
+"ru": "Тигры и козы.",
+"ka": "ვეფხვები და თხები.",
+"zh_CN": "老虎与山羊。"
+},
+"Two boards at once. Hunt on one, herd on the other. The first board to finish decides it.": {
+"ja": "同時に二つの盤。一方で狩り、もう一方で追い込む。先に終わった盤が勝敗を決める。",
+"ko": "두 개의 판을 동시에. 한쪽에서는 사냥하고 다른 쪽에서는 몰아넣는다. 먼저 끝나는 판이 승부를 가른다.",
+"es": "Dos tableros a la vez. Caza en uno, pastorea en el otro. El primer tablero que termine decide.",
+"fr": "Deux plateaux à la fois. Chassez sur l'un, rassemblez sur l'autre. Le premier plateau fini décide.",
+"de": "Zwei Bretter gleichzeitig. Jage auf dem einen, treibe auf dem anderen. Das zuerst beendete Brett entscheidet.",
+"ru": "Две доски одновременно. На одной охотьтесь, на другой пасите. Решает доска, закончившаяся первой.",
+"ka": "ორი დაფა ერთდროულად. ერთზე ინადირე, მეორეზე მწყემსე. გადაწყვეტს ის დაფა, რომელიც პირველი დასრულდება.",
+"zh_CN": "同时进行两块棋盘。一块上猎杀，另一块上围赶。先结束的棋盘决定胜负。"
+},
+"Tower of Equations": {
+"ja": "タワー・オブ・イクエーション",
+"ko": "방정식 탑",
+"es": "Torre de Ecuaciones",
+"fr": "Tour d'Équations",
+"de": "Turm der Gleichungen",
+"ru": "Башня уравнений",
+"ka": "განტოლებათა კოშკი",
+"zh_CN": "方程之塔"
+},
+"Tower of Equations.": {
+"ja": "タワー・オブ・イクエーション。",
+"ko": "방정식 탑.",
+"es": "Torre de Ecuaciones.",
+"fr": "Tour d'Équations.",
+"de": "Turm der Gleichungen.",
+"ru": "Башня уравнений.",
+"ka": "განტოლებათა კოშკი.",
+"zh_CN": "方程之塔。"
+},
+"A target number appears. Declare how few moves you need to stack blocks into a tower that equals it, then build it in exactly that many.": {
+"ja": "目標数が現れる。それに等しい塔を積むのに必要な手数を宣言し、ちょうどその手数で作る。",
+"ko": "목표 숫자가 나타난다. 그와 같은 탑을 쌓는 데 필요한 최소 이동 수를 선언하고 정확히 그만큼으로 쌓는다.",
+"es": "Aparece un número objetivo. Declara cuántos movimientos necesitas para apilar bloques en una torre que lo iguale y constrúyela en exactamente esos movimientos.",
+"fr": "Un nombre cible apparaît. Annoncez en combien de coups au minimum vous empilez des blocs en une tour égale à ce nombre, puis construisez-la en exactement ce nombre de coups.",
+"de": "Eine Zielzahl erscheint. Sage an, wie wenige Züge du brauchst, um Blöcke zu einem Turm mit diesem Wert zu stapeln, und baue ihn in genau so vielen.",
+"ru": "Появляется целевое число. Объявите, за сколько ходов минимум вы сложите блоки в башню, равную ему, и постройте её ровно за столько.",
+"ka": "ჩნდება სამიზნე რიცხვი. გამოაცხადე, რამდენი სვლა გჭირდება ბლოკებისგან მისი ტოლი კოშკის ასაგებად და ააშენე ზუსტად ამდენ სვლაში.",
+"zh_CN": "出现一个目标数。宣布你最少需要几步把积木堆成等于它的塔，然后恰好用这么多步建成。"
+},
+"Turf Tiles": {
+"ja": "ターフタイル",
+"ko": "터프 타일",
+"es": "Fichas de Territorio",
+"fr": "Tuiles de Territoire",
+"de": "Revierplättchen",
+"ru": "Плитки территории",
+"ka": "ტერიტორიის ფილები",
+"zh_CN": "地盘方块"
+},
+"Turf Tiles.": {
+"ja": "ターフタイル。",
+"ko": "터프 타일.",
+"es": "Fichas de Territorio.",
+"fr": "Tuiles de Territoire.",
+"de": "Revierplättchen.",
+"ru": "Плитки территории.",
+"ka": "ტერიტორიის ფილები.",
+"zh_CN": "地盘方块。"
+},
+"Grow a solid square. Tiles come in a fixed order, and you may not touch a rival.": {
+"ja": "隙間のない正方形を育てる。タイルは決まった順に来る。ライバルに触れてはならない。",
+"ko": "꽉 찬 정사각형을 키운다. 타일은 정해진 순서로 나오며, 상대에게 닿아서는 안 된다.",
+"es": "Haz crecer un cuadrado sólido. Las fichas llegan en un orden fijo y no puedes tocar a un rival.",
+"fr": "Faites grandir un carré plein. Les tuiles arrivent dans un ordre fixe, et vous ne devez pas toucher un rival.",
+"de": "Lass ein festes Quadrat wachsen. Die Plättchen kommen in fester Reihenfolge, und du darfst keinen Rivalen berühren.",
+"ru": "Растите сплошной квадрат. Плитки идут в заданном порядке, и касаться соперника нельзя.",
+"ka": "გაზარდე მყარი კვადრატი. ფილები მოდის ფიქსირებული თანმიმდევრობით და მოწინააღმდეგეს ვერ შეეხები.",
+"zh_CN": "扩大一个实心正方形。方块按固定顺序出现，且不能碰到对手。"
+},
+"Wall Go II": {
+"ja": "ウォールゴーII",
+"ko": "월 고 II",
+"es": "Wall Go II",
+"fr": "Wall Go II",
+"de": "Wall Go II",
+"ru": "Уолл-го II",
+"ka": "უოლ გო II",
+"zh_CN": "围墙围棋II"
+},
+"Wall Go II.": {
+"ja": "ウォールゴーII。",
+"ko": "월 고 II.",
+"es": "Wall Go II.",
+"fr": "Wall Go II.",
+"de": "Wall Go II.",
+"ru": "Уолл-го II.",
+"ka": "უოლ გო II.",
+"zh_CN": "围墙围棋II。"
+},
+"Move a counter, then build a wall. When the walls part every player, the biggest territory survives.": {
+"ja": "コマを動かし、壁を建てる。壁が全員を分けたとき、最大の領土が生き残る。",
+"ko": "말을 움직인 뒤 벽을 세운다. 벽이 모든 플레이어를 갈라놓으면 가장 큰 영역이 살아남는다.",
+"es": "Mueve una ficha y luego construye un muro. Cuando los muros separan a todos, sobrevive el mayor territorio.",
+"fr": "Déplacez un pion, puis bâtissez un mur. Quand les murs séparent tous les joueurs, le plus grand territoire survit.",
+"de": "Bewege einen Stein, dann baue eine Mauer. Wenn die Mauern alle Spieler trennen, überlebt das größte Gebiet.",
+"ru": "Передвиньте фишку, затем постройте стену. Когда стены разделят всех игроков, выживет самая большая территория.",
+"ka": "გადაადგილე ფიშკა, შემდეგ ააშენე კედელი. როცა კედლები ყველა მოთამაშეს გაყოფს, ყველაზე დიდი ტერიტორია გადარჩება.",
+"zh_CN": "先移动棋子，再建一堵墙。当墙把所有玩家隔开时，最大的领地存活。"
+}
+}

@@ -1,0 +1,1732 @@
+{
+ "Settings": {
+  "ja": "設定",
+  "ko": "설정",
+  "es": "Ajustes",
+  "fr": "Paramètres",
+  "de": "Einstellungen",
+  "ru": "Настройки",
+  "ka": "პარამეტრები",
+  "zh_CN": "设置"
+ },
+ "SETTINGS": {
+  "ja": "設定",
+  "ko": "설정",
+  "es": "AJUSTES",
+  "fr": "PARAMÈTRES",
+  "de": "EINSTELLUNGEN",
+  "ru": "НАСТРОЙКИ",
+  "ka": "პარამეტრები",
+  "zh_CN": "设置"
+ },
+ "Sound effects": {
+  "ja": "効果音",
+  "ko": "효과음",
+  "es": "Efectos de sonido",
+  "fr": "Effets sonores",
+  "de": "Soundeffekte",
+  "ru": "Звуковые эффекты",
+  "ka": "ხმოვანი ეფექტები",
+  "zh_CN": "音效"
+ },
+ "Graphics quality": {
+  "ja": "画質",
+  "ko": "그래픽 품질",
+  "es": "Calidad gráfica",
+  "fr": "Qualité graphique",
+  "de": "Grafikqualität",
+  "ru": "Качество графики",
+  "ka": "გრაფიკის ხარისხი",
+  "zh_CN": "画质"
+ },
+ "Mouse look sensitivity": {
+  "ja": "マウス感度",
+  "ko": "마우스 감도",
+  "es": "Sensibilidad del ratón",
+  "fr": "Sensibilité de la souris",
+  "de": "Maus-Empfindlichkeit",
+  "ru": "Чувствительность мыши",
+  "ka": "მაუსის მგრძნობელობა",
+  "zh_CN": "鼠标灵敏度"
+ },
+ "New game": {
+  "ja": "新しいゲーム",
+  "ko": "새 게임",
+  "es": "Partida nueva",
+  "fr": "Nouvelle partie",
+  "de": "Neues Spiel",
+  "ru": "Новая игра",
+  "ka": "ახალი თამაში",
+  "zh_CN": "新游戏"
+ },
+ "Close (Esc)": {
+  "ja": "閉じる (Esc)",
+  "ko": "닫기 (Esc)",
+  "es": "Cerrar (Esc)",
+  "fr": "Fermer (Échap)",
+  "de": "Schließen (Esc)",
+  "ru": "Закрыть (Esc)",
+  "ka": "დახურვა (Esc)",
+  "zh_CN": "关闭 (Esc)"
+ },
+ "Close": {
+  "ja": "閉じる",
+  "ko": "닫기",
+  "es": "Cerrar",
+  "fr": "Fermer",
+  "de": "Schließen",
+  "ru": "Закрыть",
+  "ka": "დახურვა",
+  "zh_CN": "关闭"
+ },
+ "Back": {
+  "ja": "戻る",
+  "ko": "뒤로",
+  "es": "Atrás",
+  "fr": "Retour",
+  "de": "Zurück",
+  "ru": "Назад",
+  "ka": "უკან",
+  "zh_CN": "返回"
+ },
+ "Next": {
+  "ja": "次へ",
+  "ko": "다음",
+  "es": "Siguiente",
+  "fr": "Suivant",
+  "de": "Weiter",
+  "ru": "Далее",
+  "ka": "შემდეგ",
+  "zh_CN": "下一页"
+ },
+ "Previous": {
+  "ja": "前へ",
+  "ko": "이전",
+  "es": "Anterior",
+  "fr": "Précédent",
+  "de": "Zurück",
+  "ru": "Назад",
+  "ka": "წინა",
+  "zh_CN": "上一页"
+ },
+ "Skip": {
+  "ja": "スキップ",
+  "ko": "건너뛰기",
+  "es": "Saltar",
+  "fr": "Passer",
+  "de": "Überspringen",
+  "ru": "Пропустить",
+  "ka": "გამოტოვება",
+  "zh_CN": "跳过"
+ },
+ "Skip the wait": {
+  "ja": "待機をスキップ",
+  "ko": "대기 건너뛰기",
+  "es": "Saltar la espera",
+  "fr": "Passer l'attente",
+  "de": "Warten überspringen",
+  "ru": "Пропустить ожидание",
+  "ka": "ლოდინის გამოტოვება",
+  "zh_CN": "跳过等待"
+ },
+ "Your move": {
+  "ja": "あなたの番です",
+  "ko": "당신의 차례입니다",
+  "es": "Tu turno",
+  "fr": "À vous de jouer",
+  "de": "Du bist dran",
+  "ru": "Ваш ход",
+  "ka": "თქვენი სვლაა",
+  "zh_CN": "轮到你了"
+ },
+ "Waiting for the others": {
+  "ja": "他の人を待っています",
+  "ko": "다른 사람을 기다리는 중",
+  "es": "Esperando a los demás",
+  "fr": "En attente des autres",
+  "de": "Warten auf die anderen",
+  "ru": "Ожидание остальных",
+  "ka": "სხვებს ველოდებით",
+  "zh_CN": "等待其他人"
+ },
+ "Move feed": {
+  "ja": "動きの記録",
+  "ko": "진행 기록",
+  "es": "Registro de jugadas",
+  "fr": "Fil des coups",
+  "de": "Zugverlauf",
+  "ru": "Ход игры",
+  "ka": "სვლების ჩანაწერი",
+  "zh_CN": "行动记录"
+ },
+ "Rulebook": {
+  "ja": "ルールブック",
+  "ko": "규칙서",
+  "es": "Reglamento",
+  "fr": "Livre des règles",
+  "de": "Regelbuch",
+  "ru": "Правила",
+  "ka": "წესების წიგნი",
+  "zh_CN": "规则书"
+ },
+ "Language": {
+  "ja": "言語",
+  "ko": "언어",
+  "es": "Idioma",
+  "fr": "Langue",
+  "de": "Sprache",
+  "ru": "Язык",
+  "ka": "ენა",
+  "zh_CN": "语言"
+ },
+ "Choose your language": {
+  "ja": "言語を選んでください",
+  "ko": "언어를 선택하세요",
+  "es": "Elige tu idioma",
+  "fr": "Choisissez votre langue",
+  "de": "Wähle deine Sprache",
+  "ru": "Выберите язык",
+  "ka": "აირჩიეთ ენა",
+  "zh_CN": "请选择语言"
+ },
+ "You can change this later in Settings.": {
+  "ja": "後で設定から変更できます。",
+  "ko": "나중에 설정에서 바꿀 수 있습니다.",
+  "es": "Puedes cambiarlo más tarde en Ajustes.",
+  "fr": "Vous pourrez le changer plus tard dans les paramètres.",
+  "de": "Du kannst das später in den Einstellungen ändern.",
+  "ru": "Это можно изменить позже в настройках.",
+  "ka": "ამის შეცვლა შეგიძლიათ მოგვიანებით პარამეტრებში.",
+  "zh_CN": "之后可以在设置中更改。"
+ },
+ "Auto": {
+  "ja": "自動",
+  "ko": "자동",
+  "es": "Auto",
+  "fr": "Auto",
+  "de": "Auto",
+  "ru": "Авто",
+  "ka": "ავტო",
+  "zh_CN": "自动"
+ },
+ "Low": {
+  "ja": "低",
+  "ko": "낮음",
+  "es": "Bajo",
+  "fr": "Faible",
+  "de": "Niedrig",
+  "ru": "Низкое",
+  "ka": "დაბალი",
+  "zh_CN": "低"
+ },
+ "Medium": {
+  "ja": "中",
+  "ko": "중간",
+  "es": "Medio",
+  "fr": "Moyen",
+  "de": "Mittel",
+  "ru": "Среднее",
+  "ka": "საშუალო",
+  "zh_CN": "中"
+ },
+ "High": {
+  "ja": "高",
+  "ko": "높음",
+  "es": "Alto",
+  "fr": "Élevé",
+  "de": "Hoch",
+  "ru": "Высокое",
+  "ka": "მაღალი",
+  "zh_CN": "高"
+ },
+ "Sound off": {
+  "ja": "音を切る",
+  "ko": "소리 끄기",
+  "es": "Silenciar",
+  "fr": "Couper le son",
+  "de": "Ton aus",
+  "ru": "Выключить звук",
+  "ka": "ხმის გამორთვა",
+  "zh_CN": "关闭声音"
+ },
+ "Sound on": {
+  "ja": "音を入れる",
+  "ko": "소리 켜기",
+  "es": "Activar sonido",
+  "fr": "Activer le son",
+  "de": "Ton an",
+  "ru": "Включить звук",
+  "ka": "ხმის ჩართვა",
+  "zh_CN": "开启声音"
+ },
+ "Season 3 games: locked": {
+  "ja": "シーズン3のゲーム: ロック中",
+  "ko": "시즌 3 게임: 잠김",
+  "es": "Juegos de la temporada 3: bloqueados",
+  "fr": "Jeux de la saison 3 : verrouillés",
+  "de": "Spiele der Staffel 3: gesperrt",
+  "ru": "Игры 3 сезона: закрыты",
+  "ka": "მე-3 სეზონის თამაშები: დაბლოკილია",
+  "zh_CN": "第三季游戏：已锁定"
+ },
+ "Season 3 games: unlocked": {
+  "ja": "シーズン3のゲーム: 解放済み",
+  "ko": "시즌 3 게임: 열림",
+  "es": "Juegos de la temporada 3: desbloqueados",
+  "fr": "Jeux de la saison 3 : déverrouillés",
+  "de": "Spiele der Staffel 3: freigeschaltet",
+  "ru": "Игры 3 сезона: открыты",
+  "ka": "მე-3 სეზონის თამაშები: ღიაა",
+  "zh_CN": "第三季游戏：已解锁"
+ },
+ "Unlock Season 3": {
+  "ja": "シーズン3を解放",
+  "ko": "시즌 3 열기",
+  "es": "Desbloquear temporada 3",
+  "fr": "Déverrouiller la saison 3",
+  "de": "Staffel 3 freischalten",
+  "ru": "Открыть 3 сезон",
+  "ka": "მე-3 სეზონის გახსნა",
+  "zh_CN": "解锁第三季"
+ },
+ "WAITING ROOM": {
+  "ja": "待合室",
+  "ko": "대기실",
+  "es": "SALA DE ESPERA",
+  "fr": "SALLE D'ATTENTE",
+  "de": "WARTERAUM",
+  "ru": "КОМНАТА ОЖИДАНИЯ",
+  "ka": "მოლოდინის ოთახი",
+  "zh_CN": "等候室"
+ },
+ "Ready": {
+  "ja": "準備完了",
+  "ko": "준비",
+  "es": "Listo",
+  "fr": "Prêt",
+  "de": "Bereit",
+  "ru": "Готов",
+  "ka": "მზადაა",
+  "zh_CN": "准备"
+ },
+ "Waiting": {
+  "ja": "待機中",
+  "ko": "대기 중",
+  "es": "Esperando",
+  "fr": "En attente",
+  "de": "Wartet",
+  "ru": "Ждёт",
+  "ka": "ელოდება",
+  "zh_CN": "等待中"
+ },
+ "Play with others": {
+  "ja": "みんなで遊ぶ",
+  "ko": "함께 하기",
+  "es": "Jugar con otros",
+  "fr": "Jouer avec d'autres",
+  "de": "Mit anderen spielen",
+  "ru": "Играть с другими",
+  "ka": "სხვებთან თამაში",
+  "zh_CN": "与他人一起玩"
+ },
+ "Start the season": {
+  "ja": "シーズンを始める",
+  "ko": "시즌 시작",
+  "es": "Empezar la temporada",
+  "fr": "Commencer la saison",
+  "de": "Staffel beginnen",
+  "ru": "Начать сезон",
+  "ka": "სეზონის დაწყება",
+  "zh_CN": "开始本季"
+ },
+ "The next game": {
+  "ja": "次のゲーム",
+  "ko": "다음 게임",
+  "es": "El siguiente juego",
+  "fr": "Le jeu suivant",
+  "de": "Das nächste Spiel",
+  "ru": "Следующая игра",
+  "ka": "შემდეგი თამაში",
+  "zh_CN": "下一场游戏"
+ },
+ "Press one button to choose it. A move with steps builds up one click at a time; Back undoes a step.": {
+  "ja": "ボタンを押して選びます。手順のある手は一手ずつ進み、戻るで一つ取り消せます。",
+  "ko": "버튼 하나를 눌러 선택합니다. 단계가 있는 수는 한 번에 한 단계씩 쌓이고, 뒤로를 누르면 한 단계 취소됩니다.",
+  "es": "Pulsa un botón para elegir. Una jugada con pasos se construye de clic en clic; Atrás deshace un paso.",
+  "fr": "Appuyez sur un bouton pour choisir. Un coup en plusieurs étapes se construit clic après clic ; Retour annule une étape.",
+  "de": "Wähle mit einer Taste. Ein Zug mit mehreren Schritten entsteht Klick für Klick; Zurück macht einen Schritt rückgängig.",
+  "ru": "Нажмите кнопку, чтобы выбрать. Ход из нескольких шагов собирается по одному нажатию; Назад отменяет шаг.",
+  "ka": "აირჩიეთ ღილაკზე დაჭერით. რამდენიმე ნაბიჯიანი სვლა იგება თითო დაჭერით; უკან ერთ ნაბიჯს აუქმებს.",
+  "zh_CN": "点按一个按钮来选择。分步的走法每次点击推进一步，点返回可撤销一步。"
+ },
+ "Not your move": {
+  "ja": "あなたの番ではありません",
+  "ko": "당신의 차례가 아닙니다",
+  "es": "No es tu turno",
+  "fr": "Pas votre tour",
+  "de": "Du bist nicht am Zug",
+  "ru": "Не ваш ход",
+  "ka": "თქვენი სვლა არ არის",
+  "zh_CN": "还没轮到你"
+ },
+ "The board is locked for you until it is your turn. You can still stand up and talk.": {
+  "ja": "あなたの番まで盤は操作できません。立ち上がって話すことはできます。",
+  "ko": "당신의 차례가 올 때까지 판은 잠겨 있습니다. 일어나서 대화할 수는 있습니다.",
+  "es": "El tablero está bloqueado hasta tu turno. Aun así puedes levantarte y hablar.",
+  "fr": "Le plateau est verrouillé jusqu'à votre tour. Vous pouvez quand même vous lever et parler.",
+  "de": "Das Brett ist gesperrt, bis du an der Reihe bist. Aufstehen und reden kannst du trotzdem.",
+  "ru": "Доска закрыта, пока не ваш ход. Вы всё равно можете встать и поговорить.",
+  "ka": "დაფა დაბლოკილია თქვენს სვლამდე. ადგომა და საუბარი მაინც შეგიძლიათ.",
+  "zh_CN": "轮到你之前棋盘是锁定的。你仍然可以起身交谈。"
+ },
+ "Now": {
+  "ja": "今",
+  "ko": "지금",
+  "es": "Ahora",
+  "fr": "Maintenant",
+  "de": "Jetzt",
+  "ru": "Сейчас",
+  "ka": "ახლა",
+  "zh_CN": "现在"
+ },
+ "%s is thinking...": {
+  "ja": "%s が考え中...",
+  "ko": "%s 생각 중...",
+  "es": "%s está pensando...",
+  "fr": "%s réfléchit...",
+  "de": "%s überlegt...",
+  "ru": "%s думает...",
+  "ka": "%s ფიქრობს...",
+  "zh_CN": "%s 正在思考..."
+ },
+ "More choices: click the table.": {
+  "ja": "ほかの選択肢：テーブルをクリックしてください。",
+  "ko": "더 많은 선택: 테이블을 클릭하세요.",
+  "es": "Más opciones: haz clic en la mesa.",
+  "fr": "Autres choix : cliquez sur la table.",
+  "de": "Weitere Optionen: auf den Tisch klicken.",
+  "ru": "Другие варианты: нажмите на стол.",
+  "ka": "სხვა არჩევანი: დააჭირეთ მაგიდას.",
+  "zh_CN": "更多选择：请点击桌面。"
+ },
+ "Table view (B)": {
+  "ja": "テーブル視点 (B)",
+  "ko": "테이블 시점 (B)",
+  "es": "Vista de mesa (B)",
+  "fr": "Vue de table (B)",
+  "de": "Tischansicht (B)",
+  "ru": "Вид со стола (B)",
+  "ka": "მაგიდის ხედი (B)",
+  "zh_CN": "桌面视角 (B)"
+ },
+ "Board view from above (B)": {
+  "ja": "真上から見る (B)",
+  "ko": "위에서 보기 (B)",
+  "es": "Vista del tablero desde arriba (B)",
+  "fr": "Plateau vu du dessus (B)",
+  "de": "Brett von oben (B)",
+  "ru": "Доска сверху (B)",
+  "ka": "დაფა ზემოდან (B)",
+  "zh_CN": "俯视棋盘 (B)"
+ },
+ "Sit down (F)": {
+  "ja": "座る (F)",
+  "ko": "앉기 (F)",
+  "es": "Sentarse (F)",
+  "fr": "S'asseoir (F)",
+  "de": "Hinsetzen (F)",
+  "ru": "Сесть (F)",
+  "ka": "დაჯდომა (F)",
+  "zh_CN": "坐下 (F)"
+ },
+ "Stand up and walk (F)": {
+  "ja": "立って歩く (F)",
+  "ko": "일어나서 걷기 (F)",
+  "es": "Levantarse y caminar (F)",
+  "fr": "Se lever et marcher (F)",
+  "de": "Aufstehen und gehen (F)",
+  "ru": "Встать и идти (F)",
+  "ka": "ადგომა და სიარული (F)",
+  "zh_CN": "起身走动 (F)"
+ },
+ "Walk with W A S D, press E near a player to talk, Esc frees the cursor for these buttons. Your turn timer keeps running.": {
+  "ja": "W A S D で歩き、プレイヤーの近くで E を押すと話せます。Esc でカーソルを解放します。持ち時間は進み続けます。",
+  "ko": "W A S D로 걷고, 플레이어 근처에서 E를 눌러 대화합니다. Esc로 커서를 풀어 이 버튼을 쓸 수 있습니다. 제한 시간은 계속 흐릅니다.",
+  "es": "Camina con W A S D, pulsa E cerca de un jugador para hablar; Esc libera el cursor para estos botones. Tu temporizador sigue corriendo.",
+  "fr": "Marchez avec W A S D, appuyez sur E près d'un joueur pour parler ; Échap libère le curseur pour ces boutons. Votre minuteur continue.",
+  "de": "Mit W A S D gehen, E neben einem Spieler zum Sprechen; Esc gibt den Mauszeiger für diese Tasten frei. Dein Zeitlimit läuft weiter.",
+  "ru": "Ходите на W A S D, нажмите E рядом с игроком, чтобы поговорить; Esc освобождает курсор для этих кнопок. Таймер хода идёт.",
+  "ka": "ივლით W A S D-ით, მოთამაშესთან E-თი ისაუბრებთ; Esc კურსორს ათავისუფლებს ამ ღილაკებისთვის. თქვენი დრო გრძელდება.",
+  "zh_CN": "用 W A S D 行走，靠近玩家按 E 交谈，Esc 释放光标以使用这些按钮。你的回合计时仍在继续。"
+ },
+ "Standing": {
+  "ja": "順位",
+  "ko": "현재 순위",
+  "es": "Clasificación",
+  "fr": "Classement",
+  "de": "Stand",
+  "ru": "Положение",
+  "ka": "მდგომარეობა",
+  "zh_CN": "当前排名"
+ },
+ "Results": {
+  "ja": "結果",
+  "ko": "결과",
+  "es": "Resultados",
+  "fr": "Résultats",
+  "de": "Ergebnisse",
+  "ru": "Итоги",
+  "ka": "შედეგები",
+  "zh_CN": "结果"
+ },
+ "Continue": {
+  "ja": "続ける",
+  "ko": "계속",
+  "es": "Continuar",
+  "fr": "Continuer",
+  "de": "Weiter",
+  "ru": "Продолжить",
+  "ka": "გაგრძელება",
+  "zh_CN": "继续"
+ },
+ "Go to the House": {
+  "ja": "ハウスへ戻る",
+  "ko": "하우스로 가기",
+  "es": "Ir a la casa",
+  "fr": "Aller à la maison",
+  "de": "Zum Haus gehen",
+  "ru": "Пойти в дом",
+  "ka": "სახლში წასვლა",
+  "zh_CN": "回到房子"
+ },
+ "Seven days. Eight players. One leaves the house every night.": {
+  "ja": "7日間。8人のプレイヤー。毎晩1人が家を去る。",
+  "ko": "7일. 여덟 명. 매일 밤 한 명이 집을 떠난다.",
+  "es": "Siete días. Ocho jugadores. Uno abandona la casa cada noche.",
+  "fr": "Sept jours. Huit joueurs. Un quitte la maison chaque nuit.",
+  "de": "Sieben Tage. Acht Spieler. Jede Nacht verlässt einer das Haus.",
+  "ru": "Семь дней. Восемь игроков. Каждую ночь один покидает дом.",
+  "ka": "შვიდი დღე. რვა მოთამაშე. ყოველ ღამე ერთი ტოვებს სახლს.",
+  "zh_CN": "七天。八名玩家。每晚有一人离开。"
+ },
+ "New Season": {
+  "ja": "新しいシーズン",
+  "ko": "새 시즌",
+  "es": "Nueva temporada",
+  "fr": "Nouvelle saison",
+  "de": "Neue Staffel",
+  "ru": "Новый сезон",
+  "ka": "ახალი სეზონი",
+  "zh_CN": "新赛季"
+ },
+ "Load a saved game": {
+  "ja": "セーブを読み込む",
+  "ko": "저장 불러오기",
+  "es": "Cargar partida",
+  "fr": "Charger une partie",
+  "de": "Spielstand laden",
+  "ru": "Загрузить игру",
+  "ka": "შენახულის ჩატვირთვა",
+  "zh_CN": "读取存档"
+ },
+ "Controls": {
+  "ja": "操作",
+  "ko": "조작",
+  "es": "Controles",
+  "fr": "Commandes",
+  "de": "Steuerung",
+  "ru": "Управление",
+  "ka": "მართვა",
+  "zh_CN": "操作"
+ },
+ "Quit": {
+  "ja": "終了",
+  "ko": "종료",
+  "es": "Salir",
+  "fr": "Quitter",
+  "de": "Beenden",
+  "ru": "Выход",
+  "ka": "გასვლა",
+  "zh_CN": "退出"
+ },
+ "Online connections are not built yet. Open seats are filled by bots, who ready up in a moment.": {
+  "ja": "オンライン接続はまだありません。空席はボットが埋め、まもなく準備完了になります。",
+  "ko": "온라인 연결은 아직 없습니다. 빈 자리는 봇이 채우며 곧 준비합니다.",
+  "es": "Aún no hay conexión en línea. Los asientos libres los ocupan bots, que se preparan enseguida.",
+  "fr": "La connexion en ligne n'existe pas encore. Les places libres sont prises par des bots, prêts dans un instant.",
+  "de": "Online-Verbindungen gibt es noch nicht. Freie Plätze füllen Bots, die gleich bereit sind.",
+  "ru": "Онлайн пока нет. Свободные места занимают боты, они скоро будут готовы.",
+  "ka": "ონლაინ კავშირი ჯერ არ არის. თავისუფალ ადგილებს ბოტები იკავებენ და მალე მზად იქნებიან.",
+  "zh_CN": "暂无在线连接。空位由机器人填补,稍后即会准备。"
+ },
+ "You": {
+  "ja": "あなた",
+  "ko": "당신",
+  "es": "Tú",
+  "fr": "Vous",
+  "de": "Du",
+  "ru": "Вы",
+  "ka": "შენ",
+  "zh_CN": "你"
+ },
+ "(bot)": {
+  "ja": "(ボット)",
+  "ko": "(봇)",
+  "es": "(bot)",
+  "fr": "(bot)",
+  "de": "(Bot)",
+  "ru": "(бот)",
+  "ka": "(ბოტი)",
+  "zh_CN": "(机器人)"
+ },
+ "Ready, tap to undo": {
+  "ja": "準備完了、タップで取消",
+  "ko": "준비됨, 눌러서 취소",
+  "es": "Listo, toca para deshacer",
+  "fr": "Prêt, touchez pour annuler",
+  "de": "Bereit, tippen zum Zurücknehmen",
+  "ru": "Готов, нажмите для отмены",
+  "ka": "მზადაა, შეეხეთ გასაუქმებლად",
+  "zh_CN": "已准备,点按取消"
+ },
+ "NEW SEASON": {
+  "ja": "新しいシーズン",
+  "ko": "새 시즌",
+  "es": "NUEVA TEMPORADA",
+  "fr": "NOUVELLE SAISON",
+  "de": "NEUE STAFFEL",
+  "ru": "НОВЫЙ СЕЗОН",
+  "ka": "ახალი სეზონი",
+  "zh_CN": "新赛季"
+ },
+ "Difficulty": {
+  "ja": "難易度",
+  "ko": "난이도",
+  "es": "Dificultad",
+  "fr": "Difficulté",
+  "de": "Schwierigkeit",
+  "ru": "Сложность",
+  "ka": "სირთულე",
+  "zh_CN": "难度"
+ },
+ "Normal": {
+  "ja": "普通",
+  "ko": "보통",
+  "es": "Normal",
+  "fr": "Normal",
+  "de": "Normal",
+  "ru": "Обычная",
+  "ka": "ჩვეულებრივი",
+  "zh_CN": "普通"
+ },
+ "Hard": {
+  "ja": "難しい",
+  "ko": "어려움",
+  "es": "Difícil",
+  "fr": "Difficile",
+  "de": "Schwer",
+  "ru": "Сложная",
+  "ka": "რთული",
+  "zh_CN": "困难"
+ },
+ "Genius": {
+  "ja": "天才",
+  "ko": "천재",
+  "es": "Genio",
+  "fr": "Génie",
+  "de": "Genie",
+  "ru": "Гений",
+  "ka": "გენიოსი",
+  "zh_CN": "天才"
+ },
+ "Bots slip now and then. You start with 6 Pieces.": {
+  "ja": "ボットは時々ミスをします。ピースは6個から。",
+  "ko": "봇이 가끔 실수합니다. 피스 6개로 시작합니다.",
+  "es": "Los bots fallan a veces. Empiezas con 6 fichas.",
+  "fr": "Les bots se trompent parfois. Vous commencez avec 6 pièces.",
+  "de": "Bots machen ab und zu Fehler. Du startest mit 6 Steinen.",
+  "ru": "Боты иногда ошибаются. Вы начинаете с 6 фишками.",
+  "ka": "ბოტები ხანდახან შეცდებიან. იწყებთ 6 ფიშკით.",
+  "zh_CN": "机器人偶尔失误。你以6枚棋子开始。"
+ },
+ "Sharp bots with the odd slip. You start with 5 Pieces.": {
+  "ja": "鋭いボット、たまにミス。ピースは5個から。",
+  "ko": "날카로운 봇, 가끔 실수. 피스 5개로 시작합니다.",
+  "es": "Bots agudos con algún fallo. Empiezas con 5 fichas.",
+  "fr": "Bots affûtés, quelques erreurs. Vous commencez avec 5 pièces.",
+  "de": "Scharfe Bots mit seltenen Fehlern. Du startest mit 5 Steinen.",
+  "ru": "Сильные боты, редкие ошибки. Вы начинаете с 5 фишками.",
+  "ka": "მკვეთრი ბოტები, იშვიათი შეცდომით. იწყებთ 5 ფიშკით.",
+  "zh_CN": "机器人敏锐,偶有失误。你以5枚棋子开始。"
+ },
+ "Every bot plays its best line. You start with 4 Pieces.": {
+  "ja": "ボットは常に最善手。ピースは4個から。",
+  "ko": "모든 봇이 최선을 둡니다. 피스 4개로 시작합니다.",
+  "es": "Cada bot juega su mejor línea. Empiezas con 4 fichas.",
+  "fr": "Chaque bot joue son meilleur coup. Vous commencez avec 4 pièces.",
+  "de": "Jeder Bot spielt seine beste Linie. Du startest mit 4 Steinen.",
+  "ru": "Каждый бот играет лучшим ходом. Вы начинаете с 4 фишками.",
+  "ka": "ყველა ბოტი საუკეთესოს თამაშობს. იწყებთ 4 ფიშკით.",
+  "zh_CN": "每个机器人都走最佳线路。你以4枚棋子开始。"
+ },
+ "Tutorial day: a coach explains each step on day 1": {
+  "ja": "チュートリアル日:1日目はコーチが各手順を説明",
+  "ko": "튜토리얼 날: 1일차에 코치가 단계를 설명합니다",
+  "es": "Día de tutorial: un guía explica cada paso el día 1",
+  "fr": "Jour tutoriel : un coach explique chaque étape le jour 1",
+  "de": "Tutorial-Tag: Ein Coach erklärt am Tag 1 jeden Schritt",
+  "ru": "Обучающий день: тренер объясняет каждый шаг в день 1",
+  "ka": "სასწავლო დღე: პირველ დღეს მწვრთნელი ყველა ნაბიჯს განმარტავს",
+  "zh_CN": "教程日:第1天由教练讲解每一步"
+ },
+ "CONTROLS": {
+  "ja": "操作",
+  "ko": "조작",
+  "es": "CONTROLES",
+  "fr": "COMMANDES",
+  "de": "STEUERUNG",
+  "ru": "УПРАВЛЕНИЕ",
+  "ka": "მართვა",
+  "zh_CN": "操作"
+ },
+ "Walk": {
+  "ja": "歩く",
+  "ko": "걷기",
+  "es": "Caminar",
+  "fr": "Marcher",
+  "de": "Gehen",
+  "ru": "Идти",
+  "ka": "სიარული",
+  "zh_CN": "行走"
+ },
+ "Look around (always on)": {
+  "ja": "見回す(常時)",
+  "ko": "둘러보기 (항상)",
+  "es": "Mirar alrededor (siempre)",
+  "fr": "Regarder autour (toujours)",
+  "de": "Umsehen (immer an)",
+  "ru": "Осматриваться (всегда)",
+  "ka": "მიმოხედვა (ყოველთვის)",
+  "zh_CN": "环顾(始终开启)"
+ },
+ "Walk faster": {
+  "ja": "速く歩く",
+  "ko": "빨리 걷기",
+  "es": "Caminar rápido",
+  "fr": "Marcher vite",
+  "de": "Schneller gehen",
+  "ru": "Идти быстрее",
+  "ka": "სწრაფად სიარული",
+  "zh_CN": "快走"
+ },
+ "Talk, use, interact": {
+  "ja": "話す・使う・操作",
+  "ko": "말하기, 사용, 상호작용",
+  "es": "Hablar, usar, interactuar",
+  "fr": "Parler, utiliser, interagir",
+  "de": "Sprechen, benutzen, interagieren",
+  "ru": "Говорить, использовать",
+  "ka": "საუბარი, გამოყენება",
+  "zh_CN": "交谈、使用、互动"
+ },
+ "Your move page or the table": {
+  "ja": "手番のページか卓",
+  "ko": "내 차례 페이지 또는 테이블",
+  "es": "Tu página de jugada o la mesa",
+  "fr": "Votre page de coup ou la table",
+  "de": "Deine Zugseite oder der Tisch",
+  "ru": "Страница хода или стол",
+  "ka": "სვლის გვერდი ან მაგიდა",
+  "zh_CN": "行动页面或牌桌"
+ },
+ "Notebook": {
+  "ja": "ノート",
+  "ko": "노트",
+  "es": "Cuaderno",
+  "fr": "Carnet",
+  "de": "Notizbuch",
+  "ru": "Блокнот",
+  "ka": "რვეული",
+  "zh_CN": "笔记本"
+ },
+ "Rules card": {
+  "ja": "ルールカード",
+  "ko": "규칙 카드",
+  "es": "Tarjeta de reglas",
+  "fr": "Carte des règles",
+  "de": "Regelkarte",
+  "ru": "Карточка правил",
+  "ka": "წესების ბარათი",
+  "zh_CN": "规则卡"
+ },
+ "Leaderboard": {
+  "ja": "順位表",
+  "ko": "순위표",
+  "es": "Clasificación",
+  "fr": "Classement",
+  "de": "Rangliste",
+  "ru": "Таблица лидеров",
+  "ka": "ლიდერბორდი",
+  "zh_CN": "排行榜"
+ },
+ "Skip the host or a reveal": {
+  "ja": "司会や公開をスキップ",
+  "ko": "진행자나 공개 건너뛰기",
+  "es": "Saltar al presentador o la revelación",
+  "fr": "Passer l'hôte ou la révélation",
+  "de": "Moderator oder Aufdeckung überspringen",
+  "ru": "Пропустить ведущего или показ",
+  "ka": "წამყვანის ან გამოჩენის გამოტოვება",
+  "zh_CN": "跳过主持人或揭晓"
+ },
+ "Free the cursor while walking": {
+  "ja": "歩行中にカーソルを解放",
+  "ko": "걷는 중 커서 해제",
+  "es": "Liberar el cursor al caminar",
+  "fr": "Libérer le curseur en marchant",
+  "de": "Cursor beim Gehen freigeben",
+  "ru": "Освободить курсор при ходьбе",
+  "ka": "კურსორის გათავისუფლება სიარულისას",
+  "zh_CN": "行走时释放光标"
+ },
+ "Close a panel, or pause": {
+  "ja": "パネルを閉じる、または一時停止",
+  "ko": "패널 닫기 또는 일시정지",
+  "es": "Cerrar un panel o pausar",
+  "fr": "Fermer un panneau ou pause",
+  "de": "Fenster schließen oder pausieren",
+  "ru": "Закрыть панель или пауза",
+  "ka": "პანელის დახურვა ან პაუზა",
+  "zh_CN": "关闭面板或暂停"
+ },
+ "(hold)": {
+  "ja": "(長押し)",
+  "ko": "(누르기)",
+  "es": "(mantener)",
+  "fr": "(maintenir)",
+  "de": "(halten)",
+  "ru": "(удерживать)",
+  "ka": "(დაჭერა)",
+  "zh_CN": "(按住)"
+ },
+ "SAVE TO A SLOT": {
+  "ja": "スロットに保存",
+  "ko": "슬롯에 저장",
+  "es": "GUARDAR EN RANURA",
+  "fr": "SAUVEGARDER",
+  "de": "IN SLOT SPEICHERN",
+  "ru": "СОХРАНИТЬ В СЛОТ",
+  "ka": "სლოტში შენახვა",
+  "zh_CN": "存入存档位"
+ },
+ "LOAD A GAME": {
+  "ja": "ゲームを読み込む",
+  "ko": "게임 불러오기",
+  "es": "CARGAR PARTIDA",
+  "fr": "CHARGER UNE PARTIE",
+  "de": "SPIEL LADEN",
+  "ru": "ЗАГРУЗИТЬ ИГРУ",
+  "ka": "თამაშის ჩატვირთვა",
+  "zh_CN": "读取游戏"
+ },
+ "Auto-save": {
+  "ja": "オートセーブ",
+  "ko": "자동 저장",
+  "es": "Autoguardado",
+  "fr": "Sauvegarde auto",
+  "de": "Autospeichern",
+  "ru": "Автосохранение",
+  "ka": "ავტოშენახვა",
+  "zh_CN": "自动存档"
+ },
+ "Slot": {
+  "ja": "スロット",
+  "ko": "슬롯",
+  "es": "Ranura",
+  "fr": "Emplacement",
+  "de": "Slot",
+  "ru": "Слот",
+  "ka": "სლოტი",
+  "zh_CN": "存档位"
+ },
+ "empty": {
+  "ja": "空",
+  "ko": "비어 있음",
+  "es": "vacío",
+  "fr": "vide",
+  "de": "leer",
+  "ru": "пусто",
+  "ka": "ცარიელი",
+  "zh_CN": "空"
+ },
+ "The game also saves itself after every step.": {
+  "ja": "ゲームは各段階の後に自動で保存されます。",
+  "ko": "게임은 매 단계마다 자동 저장됩니다.",
+  "es": "El juego también se guarda solo tras cada paso.",
+  "fr": "Le jeu se sauvegarde aussi après chaque étape.",
+  "de": "Das Spiel speichert nach jedem Schritt selbst.",
+  "ru": "Игра также сохраняется после каждого шага.",
+  "ka": "თამაში ყოველი ნაბიჯის შემდეგ თავად ინახება.",
+  "zh_CN": "游戏每一步后也会自动存档。"
+ },
+ "PAUSED": {
+  "ja": "一時停止",
+  "ko": "일시정지",
+  "es": "PAUSA",
+  "fr": "PAUSE",
+  "de": "PAUSIERT",
+  "ru": "ПАУЗА",
+  "ka": "პაუზა",
+  "zh_CN": "已暂停"
+ },
+ "Resume": {
+  "ja": "再開",
+  "ko": "계속",
+  "es": "Reanudar",
+  "fr": "Reprendre",
+  "de": "Fortsetzen",
+  "ru": "Продолжить",
+  "ka": "გაგრძელება",
+  "zh_CN": "继续"
+ },
+ "Save": {
+  "ja": "保存",
+  "ko": "저장",
+  "es": "Guardar",
+  "fr": "Sauvegarder",
+  "de": "Speichern",
+  "ru": "Сохранить",
+  "ka": "შენახვა",
+  "zh_CN": "保存"
+ },
+ "Continue    Day %d of 7, %d Pieces, %s": {
+  "ja": "続ける    %d日目 / 7、ピース %d、%s",
+  "ko": "계속    %d일째 / 7, 피스 %d, %s",
+  "es": "Continuar    Día %d de 7, %d fichas, %s",
+  "fr": "Continuer    Jour %d sur 7, %d pièces, %s",
+  "de": "Fortsetzen    Tag %d von 7, %d Teile, %s",
+  "ru": "Продолжить    День %d из 7, фишек: %d, %s",
+  "ka": "გაგრძელება    დღე %d / 7, ფიშკა: %d, %s",
+  "zh_CN": "继续    第%d天 / 7，%d枚棋子，%s"
+ },
+ "    Day %d, %d Pieces, %s": {
+  "ja": "    %d日目、ピース %d、%s",
+  "ko": "    %d일째, 피스 %d, %s",
+  "es": "    Día %d, %d fichas, %s",
+  "fr": "    Jour %d, %d pièces, %s",
+  "de": "    Tag %d, %d Teile, %s",
+  "ru": "    День %d, фишек: %d, %s",
+  "ka": "    დღე %d, ფიშკა: %d, %s",
+  "zh_CN": "    第%d天，%d枚棋子，%s"
+ },
+ "Day %d of %d": {
+  "ja": "%d日目 / %d",
+  "ko": "%d일째 / %d",
+  "es": "Día %d de %d",
+  "fr": "Jour %d sur %d",
+  "de": "Tag %d von %d",
+  "ru": "День %d из %d",
+  "ka": "დღე %d / %d",
+  "zh_CN": "第%d天 / %d"
+ },
+ "Night  |  Day %d": {
+  "ja": "夜  |  %d日目",
+  "ko": "밤  |  %d일째",
+  "es": "Noche  |  Día %d",
+  "fr": "Nuit  |  Jour %d",
+  "de": "Nacht  |  Tag %d",
+  "ru": "Ночь  |  День %d",
+  "ka": "ღამე  |  დღე %d",
+  "zh_CN": "夜晚  |  第%d天"
+ },
+ "Spectating  |  Day %d": {
+  "ja": "観戦中  |  %d日目",
+  "ko": "관전 중  |  %d일째",
+  "es": "Espectando  |  Día %d",
+  "fr": "Spectateur  |  Jour %d",
+  "de": "Zuschauen  |  Tag %d",
+  "ru": "Наблюдение  |  День %d",
+  "ka": "ყურება  |  დღე %d",
+  "zh_CN": "观战中  |  第%d天"
+ },
+ "Tab (hold)": {
+  "ja": "Tab（長押し）",
+  "ko": "Tab (누르고 있기)",
+  "es": "Tab (mantener)",
+  "fr": "Tab (maintenir)",
+  "de": "Tab (halten)",
+  "ru": "Tab (удерживать)",
+  "ka": "Tab (დაჭერით)",
+  "zh_CN": "Tab（按住）"
+ },
+ "Alt (hold)": {
+  "ja": "Alt（長押し）",
+  "ko": "Alt (누르고 있기)",
+  "es": "Alt (mantener)",
+  "fr": "Alt (maintenir)",
+  "de": "Alt (halten)",
+  "ru": "Alt (удерживать)",
+  "ka": "Alt (დაჭერით)",
+  "zh_CN": "Alt（按住）"
+ },
+ "The jury": {
+  "ja": "陪審員",
+  "ko": "배심원",
+  "es": "El jurado",
+  "fr": "Le jury",
+  "de": "Die Jury",
+  "ru": "Жюри",
+  "ka": "ნაფიცი მსაჯულები",
+  "zh_CN": "陪审团"
+ },
+ "Make your case": {
+  "ja": "訴えを述べる",
+  "ko": "주장을 펼치기",
+  "es": "Defiende tu caso",
+  "fr": "Plaidez votre cause",
+  "de": "Plädiere für dich",
+  "ru": "Изложите свою позицию",
+  "ka": "წარადგინე შენი საქმე",
+  "zh_CN": "陈述你的理由"
+ },
+ "Finalists: %s. Jury: %s.%s": {
+  "ja": "決勝進出者: %s。陪審員: %s。%s",
+  "ko": "결승 진출자: %s. 배심원: %s.%s",
+  "es": "Finalistas: %s. Jurado: %s.%s",
+  "fr": "Finalistes : %s. Jury : %s.%s",
+  "de": "Finalisten: %s. Jury: %s.%s",
+  "ru": "Финалисты: %s. Жюри: %s.%s",
+  "ka": "ფინალისტები: %s. ჟიური: %s.%s",
+  "zh_CN": "决赛选手：%s。陪审团：%s。%s"
+ },
+ " and ": {
+  "ja": "と",
+  "ko": " 및 ",
+  "es": " y ",
+  "fr": " et ",
+  "de": " und ",
+  "ru": " и ",
+  "ka": " და ",
+  "zh_CN": "和"
+ },
+ "you": {
+  "ja": "あなた",
+  "ko": "당신",
+  "es": "tú",
+  "fr": "vous",
+  "de": "du",
+  "ru": "вы",
+  "ka": "შენ",
+  "zh_CN": "你"
+ },
+ "nobody": {
+  "ja": "なし",
+  "ko": "없음",
+  "es": "nadie",
+  "fr": "personne",
+  "de": "niemand",
+  "ru": "никого",
+  "ka": "არავინ",
+  "zh_CN": "无人"
+ },
+ " Edge: %s.": {
+  "ja": " 優位: %s。",
+  "ko": " 우위: %s.",
+  "es": " Ventaja: %s.",
+  "fr": " Avantage : %s.",
+  "de": " Vorteil: %s.",
+  "ru": " Преимущество: %s.",
+  "ka": " უპირატესობა: %s.",
+  "zh_CN": " 优势：%s。"
+ },
+ "Hold V (or the button) and speak to the jury. Talk about matches you won, promises you kept, the cage, your opponent's broken word, or speak to a juror by name. They know the season: claims that are not true cost you.": {
+  "ja": "Vキー(またはボタン)を押したまま陪審員に話しかけましょう。勝った試合、守った約束、檻、相手の破られた約束、または陪審員の名前を呼んで語ります。陪審員はシーズンを知っています。事実でない主張は不利になります。",
+  "ko": "V 키(또는 버튼)를 누른 채 배심원에게 말하세요. 이긴 게임, 지킨 약속, 감옥, 상대의 깨진 약속을 이야기하거나 배심원 이름을 불러 말하세요. 배심원은 시즌을 알고 있어 거짓 주장은 불리합니다.",
+  "es": "Mantén V (o el botón) y habla al jurado. Habla de partidas ganadas, promesas cumplidas, la jaula, la palabra rota de tu rival, o dirígete a un jurado por su nombre. Conocen la temporada: las afirmaciones falsas te cuestan.",
+  "fr": "Maintenez V (ou le bouton) et parlez au jury. Évoquez vos victoires, vos promesses tenues, la cage, la parole rompue de votre adversaire, ou interpellez un juré par son nom. Ils connaissent la saison : les affirmations fausses vous coûtent.",
+  "de": "Halte V (oder die Taste) und sprich zur Jury. Sprich über gewonnene Spiele, gehaltene Versprechen, den Käfig, das gebrochene Wort deines Gegners oder sprich ein Jurymitglied mit Namen an. Sie kennen die Staffel: falsche Behauptungen kosten dich.",
+  "ru": "Удерживайте V (или кнопку) и говорите с жюри. Расскажите о выигранных играх, сдержанных обещаниях, клетке, нарушенном слове соперника или обратитесь к juror по имени. Они знают сезон: ложные заявления вам вредят.",
+  "ka": "დააჭირე V-ს (ან ღილაკს) და ესაუბრე ჟიურის. ისაუბრე მოგებულ თამაშებზე, შესრულებულ დაპირებებზე, გალიაზე, მოწინააღმდეგის გატეხილ სიტყვაზე ან მიმართე მსაჯულს სახელით. ისინი სეზონს იცნობენ: ყალბი განცხადებები ზარალს გაყენებს.",
+  "zh_CN": "按住 V 键(或按钮)向陪审团发言。可以谈你赢下的比赛、守住的承诺、牢笼、对手食言,或直呼某位陪审员的名字。他们了解整个赛季:不实的说法会让你吃亏。"
+ },
+ "Hold to speak   V": {
+  "ja": "押して話す   V",
+  "ko": "누르고 말하기   V",
+  "es": "Mantén para hablar   V",
+  "fr": "Maintenir pour parler   V",
+  "de": "Halten zum Sprechen   V",
+  "ru": "Удерживать для речи   V",
+  "ka": "დააჭირე სალაპარაკოდ   V",
+  "zh_CN": "按住说话   V"
+ },
+ "Type your case and press Enter": {
+  "ja": "主張を入力してEnterを押す",
+  "ko": "주장을 입력하고 Enter를 누르세요",
+  "es": "Escribe tu caso y pulsa Intro",
+  "fr": "Tapez votre plaidoirie et appuyez sur Entrée",
+  "de": "Tippe dein Plädoyer und drücke Enter",
+  "ru": "Введите речь и нажмите Enter",
+  "ka": "აკრიფე შენი სიტყვა და დააჭირე Enter-ს",
+  "zh_CN": "输入你的陈词并按回车"
+ },
+ "speaking to %s": {
+  "ja": "%s に話しかけている",
+  "ko": "%s에게 말하는 중",
+  "es": "hablando a %s",
+  "fr": "s'adresse à %s",
+  "de": "spricht zu %s",
+  "ru": "обращается к %s",
+  "ka": "მიმართავს %s-ს",
+  "zh_CN": "对 %s 说话"
+ },
+ "the record backs you": {
+  "ja": "記録があなたを裏付けている",
+  "ko": "기록이 당신을 뒷받침합니다",
+  "es": "el registro te respalda",
+  "fr": "les faits vous donnent raison",
+  "de": "die Aufzeichnung stützt dich",
+  "ru": "факты вас подтверждают",
+  "ka": "ჩანაწერი გიდასტურებს",
+  "zh_CN": "记录支持你"
+ },
+ "the jury knows that is not true": {
+  "ja": "陪審員はそれが事実でないと知っている",
+  "ko": "배심원은 그것이 사실이 아님을 압니다",
+  "es": "el jurado sabe que eso no es cierto",
+  "fr": "le jury sait que c'est faux",
+  "de": "die Jury weiß, dass das nicht stimmt",
+  "ru": "жюри знает, что это неправда",
+  "ka": "ჟიური იცის, რომ ეს ტყუილია",
+  "zh_CN": "陪审团知道那不是真的"
+ },
+ "Rest my case": {
+  "ja": "弁論を終える",
+  "ko": "변론을 마칩니다",
+  "es": "Dar mi caso por cerrado",
+  "fr": "Je m'en tiens là",
+  "de": "Ich ruhe meinen Fall",
+  "ru": "Закончить речь",
+  "ka": "დავასრულო სიტყვა",
+  "zh_CN": "陈词完毕"
+ },
+ "You sit on the jury. Cast your vote.": {
+  "ja": "あなたは陪審員です。投票してください。",
+  "ko": "당신은 배심원입니다. 투표하세요.",
+  "es": "Eres parte del jurado. Emite tu voto.",
+  "fr": "Vous siégez au jury. Votez.",
+  "de": "Du sitzt in der Jury. Gib deine Stimme ab.",
+  "ru": "Вы в составе жюри. Проголосуйте.",
+  "ka": "შენ ჟიურის წევრი ხარ. მისცე ხმა.",
+  "zh_CN": "你是陪审员。请投票。"
+ },
+ "Vote for %s": {
+  "ja": "%s に投票",
+  "ko": "%s에게 투표",
+  "es": "Votar por %s",
+  "fr": "Voter pour %s",
+  "de": "Stimme für %s",
+  "ru": "Голос за %s",
+  "ka": "ხმა %s-ს",
+  "zh_CN": "投给 %s"
+ },
+ "Hear the votes": {
+  "ja": "投票を聞く",
+  "ko": "투표 결과 듣기",
+  "es": "Escuchar los votos",
+  "fr": "Écouter les votes",
+  "de": "Stimmen anhören",
+  "ru": "Услышать голоса",
+  "ka": "მოვისმინოთ ხმები",
+  "zh_CN": "听取投票"
+ },
+ "%s: \"%s\"": {
+  "ja": "%s: 「%s」",
+  "ko": "%s: \"%s\"",
+  "es": "%s: \"%s\"",
+  "fr": "%s : « %s »",
+  "de": "%s: „%s“",
+  "ru": "%s: «%s»",
+  "ka": "%s: „%s“",
+  "zh_CN": "%s：“%s”"
+ },
+ "You vote for %s.": {
+  "ja": "あなたは %s に投票しました。",
+  "ko": "당신은 %s에게 투표했습니다.",
+  "es": "Votas por %s.",
+  "fr": "Vous votez pour %s.",
+  "de": "Du stimmst für %s.",
+  "ru": "Вы голосуете за %s.",
+  "ka": "შენ ხმას აძლევ %s-ს.",
+  "zh_CN": "你投给了 %s。"
+ },
+ "yourself": {
+  "ja": "自分自身",
+  "ko": "자기 자신",
+  "es": "ti mismo",
+  "fr": "vous-même",
+  "de": "dich selbst",
+  "ru": "себя",
+  "ka": "საკუთარ თავს",
+  "zh_CN": "你自己"
+ },
+ "%s votes for %s.": {
+  "ja": "%s は %s に投票しました。",
+  "ko": "%s 님이 %s에게 투표했습니다.",
+  "es": "%s vota por %s.",
+  "fr": "%s vote pour %s.",
+  "de": "%s stimmt für %s.",
+  "ru": "%s голосует за %s.",
+  "ka": "%s ხმას აძლევს %s-ს.",
+  "zh_CN": "%s 投给了 %s。"
+ },
+ "Votes: %s%s": {
+  "ja": "得票: %s%s",
+  "ko": "득표: %s%s",
+  "es": "Votos: %s%s",
+  "fr": "Votes : %s%s",
+  "de": "Stimmen: %s%s",
+  "ru": "Голоса: %s%s",
+  "ka": "ხმები: %s%s",
+  "zh_CN": "得票：%s%s"
+ },
+ "  (edge counted)": {
+  "ja": "  (優位を加算)",
+  "ko": "  (우위 포함)",
+  "es": "  (ventaja incluida)",
+  "fr": "  (avantage compté)",
+  "de": "  (Vorteil eingerechnet)",
+  "ru": "  (преимущество учтено)",
+  "ka": "  (უპირატესობა ჩათვლილია)",
+  "zh_CN": "  (已计入优势)"
+ },
+ "%s wins the season.": {
+  "ja": "%s がシーズンに勝利しました。",
+  "ko": "%s 님이 시즌에서 우승했습니다.",
+  "es": "%s gana la temporada.",
+  "fr": "%s remporte la saison.",
+  "de": "%s gewinnt die Staffel.",
+  "ru": "%s побеждает в сезоне.",
+  "ka": "%s იგებს სეზონს.",
+  "zh_CN": "%s 赢得本赛季。"
+ },
+ "You win": {
+  "ja": "あなた",
+  "ko": "당신",
+  "es": "Ganas",
+  "fr": "Vous gagnez",
+  "de": "Du gewinnst",
+  "ru": "Вы выигрываете",
+  "ka": "შენ იგებ",
+  "zh_CN": "你"
+ },
+ "Season twist": {
+  "ja": "シーズンの捻り",
+  "ko": "시즌 반전",
+  "es": "Giro de la temporada",
+  "fr": "Rebondissement de la saison",
+  "de": "Wendung der Staffel",
+  "ru": "Поворот сезона",
+  "ka": "სეზონის შემობრუნება",
+  "zh_CN": "赛季转折"
+ },
+ "Tonight the house names a suspect. Your pick:": {
+  "ja": "今夜、家は容疑者を指名します。あなたの選択:",
+  "ko": "오늘 밤 하우스가 용의자를 지목합니다. 당신의 선택:",
+  "es": "Esta noche la casa nombra a un sospechoso. Tu elección:",
+  "fr": "Ce soir, la maison désigne un suspect. Votre choix :",
+  "de": "Heute Nacht benennt das Haus einen Verdächtigen. Deine Wahl:",
+  "ru": "Сегодня ночью дом назовёт подозреваемого. Ваш выбор:",
+  "ka": "ამ ღამით სახლი ეჭვმიტანილს დაასახელებს. შენი არჩევანი:",
+  "zh_CN": "今晚大家将指认一名嫌疑人。你的选择:"
+ },
+ "The house voted.": {
+  "ja": "家は投票しました。",
+  "ko": "하우스가 투표했습니다.",
+  "es": "La casa ha votado.",
+  "fr": "La maison a voté.",
+  "de": "Das Haus hat abgestimmt.",
+  "ru": "Дом проголосовал.",
+  "ka": "სახლმა მისცა ხმა.",
+  "zh_CN": "大家已投票。"
+ },
+ "The Saboteur was %s.": {
+  "ja": "妨害者は %s でした。",
+  "ko": "방해꾼은 %s였습니다.",
+  "es": "El Saboteador era %s.",
+  "fr": "Le Saboteur était %s.",
+  "de": "Der Saboteur war %s.",
+  "ru": "Саботажником был %s.",
+  "ka": "მომხდენი იყო %s.",
+  "zh_CN": "破坏者是 %s。"
+ },
+ "The Saboteur is still hidden.": {
+  "ja": "妨害者はまだ隠れています。",
+  "ko": "방해꾼은 아직 숨어 있습니다.",
+  "es": "El Saboteador sigue oculto.",
+  "fr": "Le Saboteur reste caché.",
+  "de": "Der Saboteur ist weiterhin versteckt.",
+  "ru": "Саботажник всё ещё скрыт.",
+  "ka": "მომხდენი ჯერ კიდევ დამალულია.",
+  "zh_CN": "破坏者仍未暴露。"
+ },
+ "Caught: %s compared notes on day %d and found you told them different stories.": {
+  "ja": "発覚: %s が %d 日目に情報を照らし合わせ、あなたが違う話をしていたと気づきました。",
+  "ko": "발각: %s 님이 %d일째에 정보를 맞춰 보고 당신이 서로 다른 이야기를 했음을 알아냈습니다.",
+  "es": "Descubierto: %s comparó notas el día %d y vio que les contaste historias distintas.",
+  "fr": "Pris : %s ont comparé leurs notes au jour %d et vu que vous leur aviez raconté des histoires différentes.",
+  "de": "Erwischt: %s verglichen am Tag %d ihre Notizen und merkten, dass du ihnen verschiedene Geschichten erzählt hast.",
+  "ru": "Разоблачение: %s сравнили заметки в день %d и поняли, что вы рассказывали им разное.",
+  "ka": "გამჟღავნდი: %s-მა %d დღეს შეადარეს ჩანაწერები და მიხვდნენ, რომ სხვადასხვა ამბავი უთხარი.",
+  "zh_CN": "被识破:%s 在第 %d 天对照了信息,发现你对他们讲了不同的故事。"
+ },
+ "Watching the season": {
+  "ja": "シーズンを観戦中",
+  "ko": "시즌 관전 중",
+  "es": "Viendo la temporada",
+  "fr": "Vous regardez la saison",
+  "de": "Staffel ansehen",
+  "ru": "Наблюдение за сезоном",
+  "ka": "სეზონზე დაკვირვება",
+  "zh_CN": "观看赛季"
+ },
+ "Day %d, free time. Walk up to a group to hear what they are saying, or fly the free camera.": {
+  "ja": "%d 日目、自由時間。グループに近づいて会話を聞くか、フリーカメラで飛び回りましょう。",
+  "ko": "%d일째, 자유 시간. 무리에 다가가 대화를 듣거나 자유 카메라로 날아다니세요.",
+  "es": "Día %d, tiempo libre. Acércate a un grupo para oír lo que dicen o vuela con la cámara libre.",
+  "fr": "Jour %d, temps libre. Approchez d'un groupe pour écouter ou volez avec la caméra libre.",
+  "de": "Tag %d, Freizeit. Geh zu einer Gruppe, um zuzuhören, oder fliege mit der freien Kamera.",
+  "ru": "День %d, свободное время. Подойдите к группе, чтобы послушать, или летайте свободной камерой.",
+  "ka": "დღე %d, თავისუფალი დრო. მიდი ჯგუფთან მოსასმენად ან იფრინე თავისუფალი კამერით.",
+  "zh_CN": "第 %d 天,自由时间。走近一组人听他们说话,或使用自由相机飞行。"
+ },
+ "Day %d: %s, move by move.": {
+  "ja": "%d 日目: %s、一手ずつ。",
+  "ko": "%d일째: %s, 한 수씩.",
+  "es": "Día %d: %s, jugada a jugada.",
+  "fr": "Jour %d : %s, coup par coup.",
+  "de": "Tag %d: %s, Zug um Zug.",
+  "ru": "День %d: %s, ход за ходом.",
+  "ka": "დღე %d: %s, სვლა სვლით.",
+  "zh_CN": "第 %d 天:%s,逐步观看。"
+ },
+ "Sundown: %s against %s in the cage.": {
+  "ja": "日没: 檻の中で %s 対 %s。",
+  "ko": "일몰: 감옥에서 %s 대 %s.",
+  "es": "Anochecer: %s contra %s en la jaula.",
+  "fr": "Coucher du soleil : %s contre %s dans la cage.",
+  "de": "Sonnenuntergang: %s gegen %s im Käfig.",
+  "ru": "Закат: %s против %s в клетке.",
+  "ka": "მზის ჩასვლა: %s %s-ს წინააღმდეგ გალიაში.",
+  "zh_CN": "日落:%s 对阵 %s,在牢笼中。"
+ },
+ "Sundown.": {
+  "ja": "日没。",
+  "ko": "일몰.",
+  "es": "Anochecer.",
+  "fr": "Coucher du soleil.",
+  "de": "Sonnenuntergang.",
+  "ru": "Закат.",
+  "ka": "მზის ჩასვლა.",
+  "zh_CN": "日落。"
+ },
+ "Speed": {
+  "ja": "速度",
+  "ko": "속도",
+  "es": "Velocidad",
+  "fr": "Vitesse",
+  "de": "Tempo",
+  "ru": "Скорость",
+  "ka": "სიჩქარე",
+  "zh_CN": "速度"
+ },
+ "First person": {
+  "ja": "一人称",
+  "ko": "1인칭",
+  "es": "Primera persona",
+  "fr": "Première personne",
+  "de": "Ich-Perspektive",
+  "ru": "От первого лица",
+  "ka": "პირველი პირი",
+  "zh_CN": "第一人称"
+ },
+ "Free camera": {
+  "ja": "フリーカメラ",
+  "ko": "자유 카메라",
+  "es": "Cámara libre",
+  "fr": "Caméra libre",
+  "de": "Freie Kamera",
+  "ru": "Свободная камера",
+  "ka": "თავისუფალი კამერა",
+  "zh_CN": "自由相机"
+ },
+ "W A S D fly, mouse looks, E up, Q down, Shift faster.": {
+  "ja": "WASDで移動、マウスで視点、Eで上昇、Qで下降、Shiftで加速。",
+  "ko": "WASD로 비행, 마우스로 시점, E 상승, Q 하강, Shift 가속.",
+  "es": "WASD vuela, el ratón mira, E sube, Q baja, Mayús acelera.",
+  "fr": "WASD pour voler, souris pour regarder, E monter, Q descendre, Maj accélérer.",
+  "de": "WASD fliegen, Maus blickt, E hoch, Q runter, Umschalt schneller.",
+  "ru": "WASD полёт, мышь поворот, E вверх, Q вниз, Shift быстрее.",
+  "ka": "WASD ფრენა, თაგვი ხედი, E ზევით, Q ქვევით, Shift უფრო სწრაფად.",
+  "zh_CN": "WASD 飞行,鼠标转向,E 上升,Q 下降,Shift 加速。"
+ },
+ "Listen in": {
+  "ja": "聞き耳を立てる",
+  "ko": "엿듣기",
+  "es": "Escuchar",
+  "fr": "Écouter",
+  "de": "Mithören",
+  "ru": "Подслушать",
+  "ka": "მოსმენა",
+  "zh_CN": "偷听"
+ },
+ "Listening to %s.": {
+  "ja": "%s の会話を聞いています。",
+  "ko": "%s 님의 대화를 듣는 중.",
+  "es": "Escuchando a %s.",
+  "fr": "Vous écoutez %s.",
+  "de": "Du hörst %s zu.",
+  "ru": "Вы слушаете %s.",
+  "ka": "უსმენ %s-ს.",
+  "zh_CN": "正在听 %s 说话。"
+ },
+ "You have heard every group today.": {
+  "ja": "今日はすべてのグループの会話を聞きました。",
+  "ko": "오늘 모든 무리의 대화를 들었습니다.",
+  "es": "Hoy has oído a todos los grupos.",
+  "fr": "Vous avez écouté tous les groupes aujourd'hui.",
+  "de": "Du hast heute jede Gruppe gehört.",
+  "ru": "Сегодня вы послушали все группы.",
+  "ka": "დღეს ყველა ჯგუფი მოისმინე.",
+  "zh_CN": "今天你已听过每一组。"
+ },
+ "Go to the match": {
+  "ja": "試合へ行く",
+  "ko": "경기장으로 가기",
+  "es": "Ir a la partida",
+  "fr": "Aller au match",
+  "de": "Zum Spiel gehen",
+  "ru": "Перейти к матчу",
+  "ka": "მატჩზე წასვლა",
+  "zh_CN": "前往比赛"
+ },
+ "Next day": {
+  "ja": "次の日",
+  "ko": "다음 날",
+  "es": "Día siguiente",
+  "fr": "Jour suivant",
+  "de": "Nächster Tag",
+  "ru": "Следующий день",
+  "ka": "შემდეგი დღე",
+  "zh_CN": "下一天"
+ },
+ "Go to sundown": {
+  "ja": "日没へ進む",
+  "ko": "일몰로 가기",
+  "es": "Ir al anochecer",
+  "fr": "Aller au coucher du soleil",
+  "de": "Zum Sonnenuntergang",
+  "ru": "К закату",
+  "ka": "მზის ჩასვლაზე გადასვლა",
+  "zh_CN": "前往日落"
+ },
+ "Skip to the next match": {
+  "ja": "次の試合へスキップ",
+  "ko": "다음 경기로 건너뛰기",
+  "es": "Saltar a la siguiente partida",
+  "fr": "Passer au match suivant",
+  "de": "Zum nächsten Spiel springen",
+  "ru": "Пропустить до следующего матча",
+  "ka": "გადასვლა შემდეგ მატჩზე",
+  "zh_CN": "跳到下一场比赛"
+ },
+ "Standings": {
+  "ja": "順位",
+  "ko": "순위",
+  "es": "Clasificación",
+  "fr": "Classement",
+  "de": "Rangliste",
+  "ru": "Таблица",
+  "ka": "რეიტინგი",
+  "zh_CN": "排名"
+ },
+ "%s  %d Pieces%s": {
+  "ja": "%s  %d ピース%s",
+  "ko": "%s  %d 피스%s",
+  "es": "%s  %d Piezas%s",
+  "fr": "%s  %d Pièces%s",
+  "de": "%s  %d Steine%s",
+  "ru": "%s  %d фишек%s",
+  "ka": "%s  %d ფიში%s",
+  "zh_CN": "%s  %d 枚棋子%s"
+ },
+ "  (leader)": {
+  "ja": "  (首位)",
+  "ko": "  (선두)",
+  "es": "  (líder)",
+  "fr": "  (en tête)",
+  "de": "  (Führender)",
+  "ru": "  (лидер)",
+  "ka": "  (ლიდერი)",
+  "zh_CN": "  (领先)"
+ },
+ "Stop watching": {
+  "ja": "観戦をやめる",
+  "ko": "관전 중지",
+  "es": "Dejar de ver",
+  "fr": "Arrêter de regarder",
+  "de": "Zuschauen beenden",
+  "ru": "Закончить просмотр",
+  "ka": "ყურების შეწყვეტა",
+  "zh_CN": "停止观看"
+ },
+ "You overhear %s.": {
+  "ja": "%s の話が聞こえました。",
+  "ko": "%s 님의 대화가 들립니다.",
+  "es": "Oyes a %s.",
+  "fr": "Vous entendez %s.",
+  "de": "Du hörst zufällig %s.",
+  "ru": "Вы слышите %s.",
+  "ka": "გესმის %s.",
+  "zh_CN": "你听到了 %s。"
+ },
+ "You overhear %s": {
+  "ja": "%s の話が聞こえました",
+  "ko": "%s 님의 대화가 들립니다",
+  "es": "Oyes a %s",
+  "fr": "Vous entendez %s",
+  "de": "Du hörst zufällig %s",
+  "ru": "Вы слышите %s",
+  "ka": "გესმის %s",
+  "zh_CN": "你听到了 %s"
+ },
+ "The twist": {
+  "ja": "ひねり",
+  "ko": "반전",
+  "es": "El giro",
+  "fr": "Le rebondissement",
+  "de": "Die Wendung",
+  "ru": "Поворот",
+  "ka": "ტვისტი",
+  "zh_CN": "转折"
+ },
+ "The Saboteur was %s, hunting %s.": {
+  "ja": "破壊工作員は %s で、%s を狙っていました。",
+  "ko": "방해꾼은 %s였고, %s 님을 노렸습니다.",
+  "es": "El saboteador era %s, que iba tras %s.",
+  "fr": "Le saboteur était %s, qui visait %s.",
+  "de": "Saboteur war %s und jagte %s.",
+  "ru": "Саботажником был %s, он охотился за %s.",
+  "ka": "მავნებელი იყო %s, რომელიც %s-ს დასდევდა.",
+  "zh_CN": "破坏者是 %s,目标是 %s。"
+ },
+ "%s had a private goal: %s %s": {
+  "ja": "%s には秘密の目標がありました: %s %s",
+  "ko": "%s 님의 비밀 목표: %s %s",
+  "es": "%s tenía un objetivo privado: %s %s",
+  "fr": "%s avait un objectif privé : %s %s",
+  "de": "%s hatte ein geheimes Ziel: %s %s",
+  "ru": "У %s была тайная цель: %s %s",
+  "ka": "%s-ს ჰქონდა პირადი მიზანი: %s %s",
+  "zh_CN": "%s 有一个私人目标: %s %s"
+ },
+ "Reached.": {
+  "ja": "達成。",
+  "ko": "달성.",
+  "es": "Logrado.",
+  "fr": "Atteint.",
+  "de": "Erreicht.",
+  "ru": "Выполнено.",
+  "ka": "შესრულდა.",
+  "zh_CN": "已完成。"
+ },
+ "Missed.": {
+  "ja": "未達成。",
+  "ko": "실패.",
+  "es": "Fallido.",
+  "fr": "Manqué.",
+  "de": "Verfehlt.",
+  "ru": "Не выполнено.",
+  "ka": "ვერ შესრულდა.",
+  "zh_CN": "未完成。"
+ },
+ "Day %d  |  %s": {
+  "ja": "%d 日目  |  %s",
+  "ko": "%d일차  |  %s",
+  "es": "Día %d  |  %s",
+  "fr": "Jour %d  |  %s",
+  "de": "Tag %d  |  %s",
+  "ru": "День %d  |  %s",
+  "ka": "დღე %d  |  %s",
+  "zh_CN": "第 %d 天  |  %s"
+ },
+ "Day %d  |  Betrayal": {
+  "ja": "%d 日目  |  裏切り",
+  "ko": "%d일차  |  배신",
+  "es": "Día %d  |  Traición",
+  "fr": "Jour %d  |  Trahison",
+  "de": "Tag %d  |  Verrat",
+  "ru": "День %d  |  Предательство",
+  "ka": "დღე %d  |  ღალატი",
+  "zh_CN": "第 %d 天  |  背叛"
+ },
+ "Day %d  |  Caught": {
+  "ja": "%d 日目  |  発覚",
+  "ko": "%d일차  |  들통",
+  "es": "Día %d  |  Descubiertos",
+  "fr": "Jour %d  |  Pris sur le fait",
+  "de": "Tag %d  |  Erwischt",
+  "ru": "День %d  |  Разоблачение",
+  "ka": "დღე %d  |  გამოაშკარავდა",
+  "zh_CN": "第 %d 天  |  被识破"
+ },
+ "%s turned on %s at the Share or Take.": {
+  "ja": "%s は Share or Take で %s を裏切りました。",
+  "ko": "%s 님이 Share or Take에서 %s 님을 배신했습니다.",
+  "es": "%s traicionó a %s en Share or Take.",
+  "fr": "%s a trahi %s au Share or Take.",
+  "de": "%s hat %s beim Share or Take verraten.",
+  "ru": "%s предал %s в Share or Take.",
+  "ka": "%s-მა უღალატა %s-ს Share or Take-ში.",
+  "zh_CN": "%s 在 Share or Take 中背叛了 %s。"
+ },
+ "%s turned on %s.": {
+  "ja": "%s は %s を裏切りました。",
+  "ko": "%s 님이 %s 님을 배신했습니다.",
+  "es": "%s traicionó a %s.",
+  "fr": "%s a trahi %s.",
+  "de": "%s hat %s verraten.",
+  "ru": "%s предал %s.",
+  "ka": "%s-მა უღალატა %s-ს.",
+  "zh_CN": "%s 背叛了 %s。"
+ },
+ "%s compared notes and found Mark told them different stories.": {
+  "ja": "%s はメモを見比べ、Mark が違う話をしていたと気づきました。",
+  "ko": "%s 님들이 메모를 비교해 Mark가 서로 다른 이야기를 했음을 알았습니다.",
+  "es": "%s compararon notas y descubrieron que Mark les contó historias distintas.",
+  "fr": "%s ont comparé leurs notes et vu que Mark leur a raconté des histoires différentes.",
+  "de": "%s verglichen Notizen und merkten, dass Mark ihnen verschiedene Geschichten erzählt hatte.",
+  "ru": "%s сравнили записи и поняли, что Mark рассказал им разное.",
+  "ka": "%s-მა შეადარეს ჩანაწერები და აღმოაჩინეს, რომ Mark-მა სხვადასხვა ამბავი უთხრა.",
+  "zh_CN": "%s 对照了笔记,发现 Mark 对他们说的故事不一样。"
+ },
+ "%s %d votes": {
+  "ja": "%s %d 票",
+  "ko": "%s %d표",
+  "es": "%s %d votos",
+  "fr": "%s %d voix",
+  "de": "%s %d Stimmen",
+  "ru": "%s %d голосов",
+  "ka": "%s %d ხმა",
+  "zh_CN": "%s %d 票"
+ },
+ "HIGHLIGHTS": {
+  "ja": "ハイライト",
+  "ko": "하이라이트",
+  "es": "RESUMEN",
+  "fr": "TEMPS FORTS",
+  "de": "HÖHEPUNKTE",
+  "ru": "ГЛАВНОЕ",
+  "ka": "მთავარი მომენტები",
+  "zh_CN": "精彩回顾"
+ },
+ "Day %d, %s: you %+d. %s": {
+  "ja": "%d日目 %s: あなた %+d。%s",
+  "ko": "%d일차 %s: 당신 %+d. %s",
+  "es": "Día %d, %s: tú %+d. %s",
+  "fr": "Jour %d, %s : vous %+d. %s",
+  "de": "Tag %d, %s: du %+d. %s",
+  "ru": "День %d, %s: вы %+d. %s",
+  "ka": "დღე %d, %s: შენ %+d. %s",
+  "zh_CN": "第%d天 %s：你 %+d。%s"
+ },
+ "%s broke a pact with %s.": {
+  "ja": "%sは%sとの約束を破った。",
+  "ko": "%s 님이 %s 님과의 약속을 깼다.",
+  "es": "%s rompió un pacto con %s.",
+  "fr": "%s a rompu un pacte avec %s.",
+  "de": "%s hat einen Pakt mit %s gebrochen.",
+  "ru": "%s нарушил(а) союз с %s.",
+  "ka": "%s-მ შეთანხმება დაარღვია %s-თან.",
+  "zh_CN": "%s 违背了与 %s 的约定。"
+ },
+ "%s left the game: %s.": {
+  "ja": "%sは脱落した: %s。",
+  "ko": "%s 님이 탈락했다: %s.",
+  "es": "%s salió del juego: %s.",
+  "fr": "%s a quitté la partie : %s.",
+  "de": "%s ist ausgeschieden: %s.",
+  "ru": "%s выбыл(а) из игры: %s.",
+  "ka": "%s თამაშიდან გავიდა: %s.",
+  "zh_CN": "%s 离开了游戏：%s。"
+ },
+ "%s took %+d in %s.": {
+  "ja": "%s: %+d (%s)",
+  "ko": "%s 님: %+d (%s)",
+  "es": "%s obtuvo %+d en %s.",
+  "fr": "%s a gagné %+d à %s.",
+  "de": "%s erhielt %+d bei %s.",
+  "ru": "%s получил(а) %+d в игре %s.",
+  "ka": "%s-მ მიიღო %+d თამაშში %s.",
+  "zh_CN": "%s 得 %+d（%s）。"
+ },
+ "Day %d: %s %s": {
+  "ja": "%d日目: %s %s",
+  "ko": "%d일차: %s %s",
+  "es": "Día %d: %s %s",
+  "fr": "Jour %d : %s %s",
+  "de": "Tag %d: %s %s",
+  "ru": "День %d: %s %s",
+  "ka": "დღე %d: %s %s",
+  "zh_CN": "第%d天：%s %s"
+ },
+ "Day %d: %s betrayed %s": {
+  "ja": "%d日目: %sは%sを裏切った",
+  "ko": "%d일차: %s 님이 %s 님을 배신했다",
+  "es": "Día %d: %s traicionó a %s",
+  "fr": "Jour %d : %s a trahi %s",
+  "de": "Tag %d: %s hat %s verraten",
+  "ru": "День %d: %s предал(а) %s",
+  "ka": "დღე %d: %s უღალატა %s-ს",
+  "zh_CN": "第%d天：%s 背叛了 %s"
+ },
+ "Not a legal spot. Drop on a lit square.": {
+  "ja": "そこには置けません。光っているマスに置いてください。",
+  "ko": "놓을 수 없는 곳입니다. 빛나는 칸에 놓으세요.",
+  "es": "Casilla no permitida. Suelta en una casilla iluminada.",
+  "fr": "Case interdite. Déposez sur une case éclairée.",
+  "de": "Dort nicht erlaubt. Auf ein leuchtendes Feld legen.",
+  "ru": "Сюда нельзя. Поставьте на подсвеченную клетку.",
+  "ka": "აქ არ შეიძლება. დადეთ განათებულ უჯრაზე.",
+  "zh_CN": "这里不能放。请放在发亮的格子上。"
+ },
+ "Put it on a different square.": {
+  "ja": "別のマスに置いてください。",
+  "ko": "다른 칸에 놓으세요.",
+  "es": "Ponla en otra casilla.",
+  "fr": "Posez-la sur une autre case.",
+  "de": "Auf ein anderes Feld legen.",
+  "ru": "Поставьте на другую клетку.",
+  "ka": "დადეთ სხვა უჯრაზე.",
+  "zh_CN": "请放在另一个格子上。"
+ },
+ "OUT": {
+  "ja": "脱落",
+  "ko": "탈락",
+  "es": "FUERA",
+  "fr": "ÉLIMINÉ",
+  "de": "RAUS",
+  "ru": "ВЫБЫЛ",
+  "ka": "ამოვარდა",
+  "zh_CN": "淘汰"
+ },
+ "Choose one button below.": {
+  "ja": "下のボタンから一つ選んでください。",
+  "ko": "아래 버튼 중 하나를 고르세요.",
+  "es": "Elige un botón de abajo.",
+  "fr": "Choisissez un bouton ci-dessous.",
+  "de": "Wähle unten einen Knopf.",
+  "ru": "Выберите одну кнопку ниже.",
+  "ka": "აირჩიეთ ერთი ღილაკი ქვემოთ.",
+  "zh_CN": "请选择下面的一个按钮。"
+ }
+}

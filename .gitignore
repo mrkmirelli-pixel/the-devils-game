@@ -1,0 +1,42 @@
+# Godot 4 import cache and editor data (rebuilt on first open)
+.godot/
+/android/
+
+# Screenshots and renders made by the test and director scripts
+shots*/
+*.png.tmp
+
+# Build loop logs, notes and scratch files
+*.log
+*.tmp
+*.bak
+*.bak*
+CLAUDE.md
+CLAUDE.md.tmp
+V*_NOTES.md
+V*_REPORT.md
+drafts/
+
+# Exports and archives
+exports/
+build/
+*.zip
+*.pck
+*.exe
+*.dmg
+
+# Speech recognition binaries and model (see README, "Speech recognition")
+asr/model/
+asr/linux/
+asr/libvosk.dylib
+asr/vhelper_mac
+asr/files.txt
+
+# Secrets and local settings
+.env
+.env.*
+beacon_result*.json
+
+# OS files
+.DS_Store
+Thumbs.db
